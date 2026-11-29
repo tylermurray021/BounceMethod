@@ -262,13 +262,15 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   <section class="signup" id="get-the-program">
     <div class="wrap grid">
       <div>
-        <p class="eyebrow">Stay updated</p>
+        <p class="eyebrow">Out now</p>
         <h2 class="display">Ready to jump higher?</h2>
-        <p class="sub" style="margin-bottom:0">Fill this out to stay updated on the program's release.</p>
+        <p class="sub">The Bounce Method program is out now. Get instant access and start training this week.</p>
+        <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
+        <p class="sub" style="margin:32px 0 0"><b style="color:var(--text)">Questions?</b> Not sure if it's right for you? Send us your age, your goals or any questions, and we'll get back to you.</p>
         <ul class="perks">
-          <li>Be the first to know when it launches</li>
-          <li>Updates on what's inside the program</li>
-          <li>Answers to any questions you have</li>
+          <li>Which level to start at</li>
+          <li>Training around your season</li>
+          <li>Anything else about the program</li>
         </ul>
       </div>
 
@@ -302,7 +304,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
 
         <p class="fine">Under 18? Please have a parent or guardian fill this out. We only use your info to contact you about Bounce Method.</p>
-        <button class="btn" type="submit" id="submit-btn">Keep me updated</button>
+        <button class="btn" type="submit" id="submit-btn">Send my question</button>
         <p class="status" id="status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -390,14 +392,14 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         if (res.ok) {
           form.reset();
           if (window.turnstile) window.turnstile.reset();
-          say("Thanks! We'll let you know when the program is released.", 'ok');
+          say("Thanks! We got your question and will get back to you soon.", 'ok');
         } else {
           say(res.d.error || 'Something went wrong. Please try again.', 'err');
           if (window.turnstile) window.turnstile.reset();
         }
       })
       .catch(function () { say('Could not send. Check your connection and try again.', 'err'); })
-      .then(function () { btn.disabled = false; btn.textContent = 'Keep me updated'; });
+      .then(function () { btn.disabled = false; btn.textContent = 'Send my question'; });
   });
 })();
 </script>
