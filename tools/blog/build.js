@@ -7,7 +7,7 @@ const gtm = home.match(/<!-- Google Tag Manager \(delayed[\s\S]*?<!-- End Google
 const gtmNoscript = home.match(/<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->/)[0];
 const footer = home.match(/<footer>[\s\S]*?<\/footer>/)[0]
   .replace('<p style="margin-top:6px">Follow the journey</p>',
-    '<p style="margin-top:6px">Follow the journey</p>\n    <p class="footlinks"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/#get-the-program"><span class="long">Get the program</span><span class="short">Sign up</span></a></p>')
+    '<p style="margin-top:6px">Follow the journey</p>\n    <p class="footlinks"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a></p>')
   .replace('<span id="yr">2026</span>', '2026');
 const icon = home.match(/<link rel="icon"[^>]*>/)[0];
 const BASE = 'https://bouncemethod.net';
@@ -131,7 +131,7 @@ ${gtmNoscript}
     <a class="logo" href="/">Bounce <span>Method</span></a>
     <nav aria-label="Main">
       <a class="navlink" href="/blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a>
-      <a class="btn small" href="/#get-the-program"><span class="long">Get the program</span><span class="short">Sign up</span></a>
+      <a class="btn small" href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a>
     </nav>
   </div>
 </header>
@@ -150,7 +150,7 @@ const cta = `    <aside class="cta" aria-labelledby="cta-title">
       <p class="eyebrow">Bounce Method</p>
       <h2 class="display" id="cta-title">Want the full plan?</h2>
       <p>Bounce Method is a complete vertical jump program for athletes. Sign up to be the first to know when it launches.</p>
-      <a class="btn" href="/#get-the-program">Get the program</a>
+      <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
     </aside>`;
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
