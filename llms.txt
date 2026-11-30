@@ -1,10 +1,10 @@
 # Bounce Method
 
-> Bounce Method is a basketball vertical jump training program for athletes. It trains strength, power, elasticity, speed and jump mechanics together in a simple weekly plan. The program has not launched yet; visitors can sign up on the homepage to be notified when it is released.
+> Bounce Method is a basketball vertical jump training program for athletes. It trains strength, power, elasticity, speed and jump mechanics together in a simple weekly plan. The program is available now at https://stan.store/bouncemethod. It was founded by Tyler Murray.
 
 ## Site
 
-- [Home](https://bouncemethod.net/): Program overview, the five-part Bounce Formula, the weekly schedule, who it's for, and the sign-up form for release updates.
+- [Home](https://bouncemethod.net/): Program overview, the five-part Bounce Formula, the weekly schedule, who it's for, the team, and a form for questions.
 - [Blog](https://bouncemethod.net/blog/): Vertical jump training articles for basketball players.
 
 ## Articles
@@ -26,7 +26,8 @@
 
 ## Contact
 
-- Sign up for updates or ask a question with the form on the [homepage](https://bouncemethod.net/#get-the-program). Under 18s should have a parent or guardian fill it out.
+- Get the program: https://stan.store/bouncemethod
+- Ask a question with the form on the [homepage](https://bouncemethod.net/#get-the-program). Under 18s should have a parent or guardian fill it out.
 - TikTok and Instagram: @bounce.method
 
 ## Notes

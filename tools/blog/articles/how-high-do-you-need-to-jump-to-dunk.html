@@ -1,0 +1,158 @@
+      <p class="lede">How high you need to jump to dunk comes down to one number: the gap between your standing reach and the rim. Most players need a vertical somewhere between 20 and 40 inches. Use the free calculator below to find your exact number in a few seconds.</p>
+      <p>A regulation rim sits <a href="https://official.nba.com/rule-no-1-court-dimensions-equipment/" target="_blank" rel="noopener">10 feet (120 inches) off the floor</a>. To dunk, you don't just touch the rim. You have to get the ball over it. So the real question is how far above your standing reach that is.</p>
+
+      <nav class="toc" aria-label="In this article">
+        <p class="toc-title">In this article</p>
+        <ol>
+          <li><a href="#calculator">Dunk calculator</a></li>
+          <li><a href="#formula">The formula</a></li>
+          <li><a href="#chart">Vertical needed to dunk by height</a></li>
+          <li><a href="#measure">How to measure your standing reach and vertical</a></li>
+          <li><a href="#my-first-dunk">How I got my first dunk</a></li>
+          <li><a href="#close-the-gap">How to close the gap</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="calculator">Dunk calculator</h2>
+      <p>Enter your height. If you know your standing reach, add it for a more accurate answer. Add your current vertical to see how far away you are.</p>
+
+      <form class="calc" id="dunk-calc" novalidate>
+        <fieldset>
+          <legend>Your height</legend>
+          <div class="calc-row">
+            <label>Feet<input type="number" id="h-ft" inputmode="numeric" min="4" max="7" value="6"></label>
+            <label>Inches<input type="number" id="h-in" inputmode="numeric" min="0" max="11" value="0"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Standing reach <small>(optional)</small></legend>
+          <div class="calc-row">
+            <label>Feet<input type="number" id="r-ft" inputmode="numeric" min="5" max="10" placeholder="8"></label>
+            <label>Inches<input type="number" id="r-in" inputmode="numeric" min="0" max="11" placeholder="0"></label>
+          </div>
+        </fieldset>
+        <label class="calc-wide">Your current vertical in inches <small>(optional)</small><input type="number" id="vert" inputmode="decimal" min="0" max="60" placeholder="e.g. 24"></label>
+        <label class="calc-check"><input type="checkbox" id="palm" checked> I can palm a basketball</label>
+      </form>
+
+      <div class="calc-out" id="calc-out" aria-live="polite">
+        <div class="calc-stat"><span class="calc-num" id="out-dunk">30"</span><span class="calc-label">vertical needed to dunk</span></div>
+        <div class="calc-stat"><span class="calc-num" id="out-rim">24"</span><span class="calc-label">vertical needed to touch the rim</span></div>
+        <p class="calc-note" id="out-note">Based on an estimated standing reach of 8'0". Measure yours for a more accurate number.</p>
+        <p class="calc-gap" id="out-gap" hidden></p>
+      </div>
+
+      <h2 id="formula">The formula</h2>
+      <p>The math is simple:</p>
+      <div class="callout">
+        <p><strong>Vertical needed to dunk = 120 inches (rim) + clearance − your standing reach</strong></p>
+      </div>
+      <ul>
+        <li><strong>Standing reach</strong> is how high you can touch standing flat-footed with one arm fully stretched up. It depends on your height and arm length.</li>
+        <li><strong>Clearance</strong> is how far above the rim your hand has to get for the ball to go in. As a rule of thumb, players who can palm the ball need about 6 inches above the rim, and players who can't palm it need closer to 10 inches, because they have to hold the ball from underneath or use two hands.</li>
+      </ul>
+      <p>If you don't know your standing reach, a rough estimate is your height times 1.33. Arm length varies a lot from player to player, though, so measuring is always better than guessing.</p>
+
+      <h2 id="chart">Vertical needed to dunk by height</h2>
+      <p>This chart uses the estimated standing reach for each height. Your numbers will be lower if you have long arms and higher if you have short arms.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Height</th><th>Est. reach</th><th>Touch rim</th><th>Dunk (can palm)</th><th>Dunk (can't palm)</th></tr></thead>
+          <tbody>
+            <tr><td>5'4"</td><td>7'1"</td><td>35"</td><td>41"</td><td>45"</td></tr>
+            <tr><td>5'6"</td><td>7'4"</td><td>32"</td><td>38"</td><td>42"</td></tr>
+            <tr><td>5'8"</td><td>7'6"</td><td>30"</td><td>36"</td><td>40"</td></tr>
+            <tr><td>5'10"</td><td>7'9"</td><td>27"</td><td>33"</td><td>37"</td></tr>
+            <tr><td>6'0"</td><td>8'0"</td><td>24"</td><td>30"</td><td>34"</td></tr>
+            <tr><td>6'2"</td><td>8'2"</td><td>22"</td><td>28"</td><td>32"</td></tr>
+            <tr><td>6'4"</td><td>8'5"</td><td>19"</td><td>25"</td><td>29"</td></tr>
+            <tr><td>6'6"</td><td>8'8"</td><td>16"</td><td>22"</td><td>26"</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two things stand out. Every couple of inches of height takes a few inches off the vertical you need. And being able to palm the ball is worth about 4 inches on its own, which is why grip strength and hand size matter more than most players think.</p>
+
+      <h2 id="measure">How to measure your standing reach and vertical</h2>
+      <p>All you need is a wall, some chalk or tape, and a tape measure. This jump-and-reach method is a version of the classic Sargent jump, one of the vertical jump tests researchers have found to be <a href="https://pubmed.ncbi.nlm.nih.gov/15320660/" target="_blank" rel="noopener">highly reliable</a>.</p>
+      <ol>
+        <li><strong>Standing reach:</strong> stand sideways next to a wall with your feet flat. Reach straight up with the arm closest to the wall and mark the highest point your fingertips touch. Measure from the floor to that mark.</li>
+        <li><strong>Jump touch:</strong> from a standstill, jump as high as you can and touch the wall at the top of your jump. Use chalk on your fingertips so it leaves a mark. Take your best of three tries.</li>
+        <li><strong>Your vertical</strong> is your jump touch minus your standing reach.</li>
+      </ol>
+      <p>Most players jump higher off a running approach than from a standstill, so test both. Use whichever one you'll actually dunk with. Retest every 3 to 4 weeks, with the same shoes and the same warm-up, so you're comparing apples to apples.</p>
+
+      <h2 id="my-first-dunk">How I got my first dunk</h2>
+      <p>I'm over 6 feet tall, and for a long time I couldn't dunk. People called me a waste of height. I blamed it on my genetics and honestly thought I'd never get my first dunk.</p>
+      <p>What changed was learning that your vertical isn't just genetics. It comes from training <a href="/#how-it-works">five things together</a>: strength, power, elasticity, speed and jump mechanics. Once I understood that, I stopped making excuses and put the work in on all five. Eventually, I was dunking, and the people who used to taunt me couldn't anymore.</p>
+      <div class="callout">
+        <p><strong>If you're tall and still can't dunk, or you think you're too short to ever get there,</strong> your genetics aren't the whole story. Find your number with the calculator above, then put in the work to close the gap. <span class="sig">— Tyler Murray, founder of Bounce Method</span></p>
+      </div>
+
+      <h2 id="close-the-gap">How to close the gap</h2>
+      <p>Once you know your number, the gap between your current vertical and your dunk vertical is your goal. Here's how to attack it:</p>
+      <ul>
+        <li><strong>Get stronger.</strong> Squats, split squats and RDLs build the force you push into the floor. For most young players this adds inches fastest, and <a href="https://pubmed.ncbi.nlm.nih.gov/19620931/" target="_blank" rel="noopener">supervised strength training is safe for teens</a> when the technique is right.</li>
+        <li><strong>Train power and elasticity.</strong> Box jumps, broad jumps, pogo hops and skips teach you to use that strength fast.</li>
+        <li><strong>Fix your approach.</strong> A longer, lower second-to-last step and a hard arm swing can add several inches without getting any stronger.</li>
+        <li><strong>Work on your grip.</strong> If you're close to palming the ball, grip work and practice with a slightly deflated ball can turn a "can't palm" number into a "can palm" number.</li>
+        <li><strong>Practice dunking smaller balls first.</strong> Start with a tennis ball, then a volleyball, then a mini basketball, then the real thing. It builds your timing at the rim.</li>
+      </ul>
+      <p>For the full breakdown, read <a href="/blog/how-to-jump-higher-for-basketball/">how to jump higher for basketball</a>, which covers the 5 qualities that decide your vertical and a simple week you can follow.</p>
+
+      <h2 id="faq">FAQ</h2>
+      <h3>How high do you need to jump to dunk?</h3>
+      <p>It depends on your standing reach. Take 120 inches (the rim), add about 6 inches if you can palm the ball or about 10 if you can't, then subtract your standing reach. For a 6'0" player with an 8'0" reach who can palm the ball, that works out to about a 30-inch vertical.</p>
+      <h3>How tall do you have to be to dunk?</h3>
+      <p>There's no minimum height. Taller players need less vertical, but plenty of players under 6 feet dunk by building a big vertical. Shorter players just need more inches: about 36 for a 5'8" player who can palm the ball, based on the chart above.</p>
+      <h3>What vertical do you need to dunk at 5'10"?</h3>
+      <p>Roughly 33 inches if you can palm the ball and 37 if you can't, assuming an average standing reach of about 7'9". Measure your own reach to get your exact number.</p>
+      <h3>What vertical do you need to dunk at 6 feet?</h3>
+      <p>About 30 inches if you can palm the ball and 34 if you can't, assuming an average standing reach of about 8'0".</p>
+      <h3>Is it easier to dunk off one foot or two?</h3>
+      <p>Most players are naturally better at one. Quick, springy players often jump higher off one foot with a running approach. Stronger, more powerful players often do better off two. Test both and train the one that gets you higher.</p>
+      <h3>How long does it take to be able to dunk?</h3>
+      <p>It depends on how big your gap is. Training consistently, most players see a measurable jump in about 6 to 8 weeks, and bigger gains come from stacking months of work. If you're within a few inches, technique and approach work alone can get you there.</p>
+
+      <p class="safety">The numbers on this page are estimates. Standing reach, hand size and jumping technique vary from player to player, so measure your own reach and vertical for the most accurate result. Stop any exercise that causes sharp or lasting pain, and check with a qualified coach or healthcare professional before starting a new training program, especially if you're under 18 or coming back from an injury.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="sources">
+        <li>NBA Official Rulebook. <a href="https://official.nba.com/rule-no-1-court-dimensions-equipment/" target="_blank" rel="noopener">Rule No. 1: Court Dimensions and Equipment</a>.</li>
+        <li>Markovic G, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/15320660/" target="_blank" rel="noopener">Reliability and factorial validity of squat and countermovement jump tests</a>. Journal of Strength and Conditioning Research, 2004.</li>
+        <li>National Strength and Conditioning Association. <a href="https://pubmed.ncbi.nlm.nih.gov/19620931/" target="_blank" rel="noopener">Youth Resistance Training: Updated Position Statement</a>. Journal of Strength and Conditioning Research, 2009.</li>
+      </ul>
+
+      <script>
+      (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var num = function (id) { var v = parseFloat($(id).value); return isFinite(v) ? v : null; };
+        var fmt = function (inches) { var i = Math.round(inches); return Math.floor(i / 12) + "'" + (i % 12) + '"'; };
+        function update() {
+          var hf = num('h-ft'), hi = num('h-in') || 0;
+          if (hf === null || hf < 3 || hf > 8) return;
+          var height = hf * 12 + hi;
+          var rf = num('r-ft'), ri = num('r-in') || 0;
+          var measured = rf !== null && rf >= 4;
+          var reach = measured ? rf * 12 + ri : Math.round(height * 1.33);
+          var clearance = $('palm').checked ? 6 : 10;
+          var rim = Math.max(0, 120 - reach);
+          var dunk = Math.max(0, 120 + clearance - reach);
+          $('out-rim').textContent = rim + '"';
+          $('out-dunk').textContent = dunk + '"';
+          $('out-note').textContent = measured
+            ? 'Based on your standing reach of ' + fmt(reach) + '.'
+            : 'Based on an estimated standing reach of ' + fmt(reach) + '. Measure yours for a more accurate number.';
+          var v = num('vert'), gap = $('out-gap');
+          if (v === null) { gap.hidden = true; return; }
+          gap.hidden = false;
+          var diff = Math.round((dunk - v) * 10) / 10;
+          gap.textContent = diff <= 0
+            ? 'Your vertical is already high enough to dunk. Time to put it into practice.'
+            : 'You are ' + diff + ' inches away from dunking. That is your training goal.';
+        }
+        $('dunk-calc').addEventListener('input', update);
+        $('dunk-calc').addEventListener('submit', function (e) { e.preventDefault(); });
+        update();
+      })();
+      </script>

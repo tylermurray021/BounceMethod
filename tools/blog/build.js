@@ -63,6 +63,7 @@ const css = `
   .toc a:hover{color:var(--orange)}
   .callout{border:1px solid var(--orange);background:rgba(255,77,26,.08);border-radius:var(--radius);padding:18px 22px;margin:28px 0}
   .callout p{margin:0;color:var(--text)}
+  .callout .sig{display:block;margin-top:10px;font-size:.92rem;color:var(--muted)}
   .table-wrap{overflow-x:auto;margin:0 0 20px;border:1px solid var(--line);border-radius:var(--radius)}
   table{width:100%;border-collapse:collapse;font-size:.95rem}
   @media(max-width:520px){table{font-size:.86rem}th,td{padding:10px 10px}td:first-child{font-size:1rem}}
@@ -71,6 +72,24 @@ const css = `
   td:first-child{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.1rem;color:var(--orange);text-transform:uppercase}
   tr:last-child td{border-bottom:0}
   .sources{font-size:.92rem;color:var(--muted)}
+  .calc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0;padding:20px 22px;display:grid;gap:16px}
+  .calc fieldset{border:0;margin:0;padding:0;min-width:0}
+  .calc legend,.calc-wide,.calc-row label{font-weight:700;font-size:.9rem;color:var(--text)}
+  .calc legend{margin-bottom:8px}
+  .calc small{color:var(--muted);font-weight:400}
+  .calc-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .calc-row label,.calc-wide{display:grid;gap:6px}
+  .calc input[type=number]{width:100%;min-height:48px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:1rem}
+  .calc-check{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text);min-height:44px;cursor:pointer}
+  .calc-check input{width:20px;height:20px;accent-color:var(--orange)}
+  .calc-out{border:1px solid var(--orange);border-top:0;background:rgba(255,77,26,.08);border-radius:0 0 var(--radius) var(--radius);padding:20px 22px;margin:0 0 28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .calc-stat{display:grid;gap:2px}
+  .calc-num{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:clamp(2.4rem,9vw,3.4rem);line-height:1;color:var(--orange)}
+  .calc-stat:nth-child(2) .calc-num{color:var(--text)}
+  .calc-label{font-size:.9rem;color:var(--muted)}
+  .calc-out p{grid-column:1/-1;margin:0!important;font-size:.95rem!important}
+  .calc-note{color:var(--muted)!important}
+  .calc-gap{color:var(--text)!important;font-weight:700}
   .team{margin:48px 0 32px}
   .team h2{font-size:clamp(1.8rem,6vw,2.6rem);margin:4px 0 18px}
   .who{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
@@ -177,6 +196,23 @@ const cta = `    <aside class="cta" aria-labelledby="cta-title">
       <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
     </aside>`;
 
+const author = `      <aside class="author" aria-label="About the author">
+        <p class="author-label">About the author</p>
+        <p class="author-name">Tyler Murray</p>
+        <p>Tyler Murray is the founder of Bounce Method. He wasn't always able to dunk. By combining strength, power and jump training, he now dunks consistently. He created Bounce Method to give athletes a clear, structured program built on established training principles. <a href="/#crew">Meet the team</a>.</p>
+        <p>Follow his training on <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener">Instagram</a> @bounce.method.</p>
+      </aside>`;
+
+// FAQ answers become FAQPage data so Google can show them in results.
+function faqFrom(body) {
+  const m = body.match(/id="faq"[\s\S]*?(?=<h2|<p class="safety"|$)/);
+  if (!m) return null;
+  const strip = s => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const qa = [...m[0].matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)]
+    .map(x => ({ '@type': 'Question', name: strip(x[1]), acceptedAnswer: { '@type': 'Answer', text: strip(x[2]) } }));
+  return qa.length ? { '@type': 'FAQPage', mainEntity: qa } : null;
+}
+
 // "Meet the team" block, copied from the home page so both stay in sync.
 const team = `    <section class="team" aria-labelledby="team-title">
       <p class="eyebrow">Meet the team</p>
@@ -186,6 +222,15 @@ const team = `    <section class="team" aria-labelledby="team-title">
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
+  slug: 'how-high-do-you-need-to-jump-to-dunk',
+  title: 'How High Do You Need to Jump to Dunk? (Free Dunk Calculator)',
+  h1: 'How high do you need to jump to dunk?',
+  desc: 'Find out exactly how high you need to jump to dunk with our free dunk calculator, plus a chart of the vertical needed by height and how to close the gap.',
+  card: 'Use the free dunk calculator to find the exact vertical you need, see the chart by height, and learn how to close the gap.',
+  eyebrow: 'Dunk calculator',
+  bodyFile: 'how-high-do-you-need-to-jump-to-dunk.html',
+  date: '2026-11-29', dateText: 'November 29, 2026', read: '6 min read',
+}, {
   slug: 'how-to-jump-higher-for-basketball',
   title: 'How to Jump Higher for Basketball: The Complete Guide',
   h1: 'How to jump higher for basketball',
@@ -210,6 +255,7 @@ for (const p of posts) {
           publisher: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' },
           image: BASE + '/images/bounce-method-player.webp', inLanguage: 'en',
         },
+        ...(faqFrom(body) ? [faqFrom(body)] : []),
         {
           '@type': 'BreadcrumbList', itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: BASE + '/' },
@@ -230,6 +276,7 @@ for (const p of posts) {
   <div class="narrow">
     <article>
 ${body}
+${author}
     </article>
 ${team}
 ${cta}
