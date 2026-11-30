@@ -79,6 +79,9 @@ const css = `
   .card h3{font-family:Anton,"Anton Fallback",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.4rem;margin:8px 0 6px;color:var(--text)}
   .card p{color:var(--muted);font-size:.93rem;margin:0}
   .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+  .crew .yt{margin-bottom:16px;border-radius:10px}
+  .crew .yt .play{width:56px;height:56px;margin:-28px 0 0 -28px}
+  .crew .yt .play svg{width:26px;height:26px}
   .author{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:36px 0 0}
   .author p{margin:0 0 10px}
   .author p:last-child{margin-bottom:0}

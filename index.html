@@ -130,6 +130,14 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .who.crew{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
   .crew .card h3{font-size:1.6rem}
   .crew .card p{color:var(--muted)}
+  .yt{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:10px;overflow:hidden;background:#000;cursor:pointer}
+  .yt img,.yt iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+  .yt .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--btn);display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.5);transition:transform .15s}
+  .yt:hover .play{transform:scale(1.08)}
+  .yt .play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+  .yt:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+  .crew .yt{margin-bottom:16px}
+  @media(prefers-reduced-motion:reduce){.yt .play{transition:none}}
 
   /* form */
   .signup{position:relative;overflow:hidden}
@@ -275,11 +283,19 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
           <p>Tyler wasn't always able to dunk. Through structured strength, power and jump training, he now dunks consistently. He founded Bounce Method to give athletes a clear, structured plan in place of random workout videos.</p>
         </article>
         <article class="card">
+          <button class="yt" type="button" data-id="3_9z8xlKJBU" aria-label="Play video: Johnny Lazaridis dunking">
+            <img src="/images/johnny-lazaridis-dunk.webp" width="420" height="747" alt="Johnny Lazaridis driving to the basket" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
           <span class="role">Athlete · 17</span>
           <h3>Johnny Lazaridis</h3>
           <p>Johnny is known for his windmill dunks and frequent in-game finishes above the rim. He trains with the same strength and plyometric methods that Bounce Method is built on.</p>
         </article>
         <article class="card">
+          <button class="yt" type="button" data-id="Y3FOWioekHk" aria-label="Play video: Max Urbanek dunking">
+            <img src="/images/max-urbanek-dunk.jpg" width="540" height="960" alt="Max Urbanek dribbling toward the hoop" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
           <span class="role">Athlete · 17</span>
           <h3>Max Urbanek</h3>
           <p>Max is an explosive athlete with the windmill dunk in his arsenal. His training includes several of the workouts featured in Bounce Method.</p>
@@ -432,6 +448,21 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       .then(function () { btn.disabled = false; btn.textContent = 'Send my question'; });
   });
 })();
+
+// YouTube videos load only when tapped, so the page stays fast.
+document.querySelectorAll('.yt').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&playsinline=1&rel=0';
+    f.title = b.getAttribute('aria-label').replace('Play video: ', '');
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    var box = document.createElement('div');
+    box.className = 'yt';
+    box.appendChild(f);
+    b.replaceWith(box);
+  }, { once: true });
+});
 </script>
 </body>
 </html>
