@@ -83,6 +83,9 @@ const css = `
   .who.crew{grid-template-columns:1fr}
   .crew .athlete{display:grid;grid-template-columns:180px 1fr;grid-template-rows:auto auto 1fr;column-gap:20px;align-content:start}
   .crew .athlete .yt{grid-row:1/span 3;margin-bottom:0}
+  .crew .founder{display:grid;grid-template-columns:180px 1fr;grid-template-rows:auto auto 1fr;column-gap:20px;align-content:start}
+  .crew .photo{grid-row:1/span 3;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block}
+  @media(max-width:540px){.crew .founder{display:block}.crew .photo{margin-bottom:16px}}
   @media(max-width:540px){.crew .athlete{display:block}.crew .athlete .yt{margin-bottom:16px}}
   .crew .yt .play{width:56px;height:56px;margin:-28px 0 0 -28px}
   .crew .yt .play svg{width:26px;height:26px}
