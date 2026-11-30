@@ -70,6 +70,20 @@ const css = `
   th{background:var(--panel-2);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
   td:first-child{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.1rem;color:var(--orange);text-transform:uppercase}
   tr:last-child td{border-bottom:0}
+  .sources{font-size:.92rem;color:var(--muted)}
+  .team{margin:48px 0 32px}
+  .team h2{font-size:clamp(1.8rem,6vw,2.6rem);margin:4px 0 18px}
+  .who{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pink)}
+  .card h3{font-family:Anton,"Anton Fallback",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.4rem;margin:8px 0 6px;color:var(--text)}
+  .card p{color:var(--muted);font-size:.93rem;margin:0}
+  .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+  .author{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:36px 0 0}
+  .author p{margin:0 0 10px}
+  .author p:last-child{margin-bottom:0}
+  .author-label{font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+  .author-name{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.6rem;text-transform:uppercase;line-height:1.1;color:var(--text)}
   .safety{font-size:.88rem!important;color:var(--muted)!important;border-top:1px solid var(--line);padding-top:18px;margin-top:36px!important}
   .cta{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 24px;margin:8px 0 56px;text-align:center;background-image:radial-gradient(500px 240px at 50% 0%,rgba(255,77,26,.2),transparent 70%)}
   .cta h2{font-size:clamp(1.8rem,6vw,2.6rem);margin:8px 0 10px}
@@ -149,9 +163,16 @@ ${body.includes('class="yt"') ? "<script>\n// YouTube videos load only when tapp
 const cta = `    <aside class="cta" aria-labelledby="cta-title">
       <p class="eyebrow">Bounce Method</p>
       <h2 class="display" id="cta-title">Want the full plan?</h2>
-      <p>Bounce Method is a complete vertical jump program for athletes. Sign up to be the first to know when it launches.</p>
+      <p>Bounce Method is a complete vertical jump program for athletes. Get instant access and start training this week.</p>
       <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
     </aside>`;
+
+// "Meet the team" block, copied from the home page so both stay in sync.
+const team = `    <section class="team" aria-labelledby="team-title">
+      <p class="eyebrow">Meet the team</p>
+      <h2 class="display" id="team-title">Built by athletes.</h2>
+      ${home.match(/<div class="who crew">[\s\S]*?<\/article>\s*<\/div>/)[0]}
+    </section>`;
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
@@ -175,7 +196,7 @@ for (const p of posts) {
         {
           '@type': 'BlogPosting', headline: p.title, description: p.desc,
           datePublished: p.date, dateModified: p.date, mainEntityOfPage: url, url,
-          author: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' },
+          author: { '@type': 'Person', name: 'Tyler Murray', url: BASE + '/#crew' },
           publisher: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' },
           image: BASE + '/images/bounce-method-player.webp', inLanguage: 'en',
         },
@@ -193,13 +214,14 @@ for (const p of posts) {
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></nav>
       <p class="eyebrow">${p.eyebrow}</p>
       <h1 class="display">${p.h1}</h1>
-      <p class="meta">By Bounce Method · ${p.read}</p>
+      <p class="meta">By Tyler Murray · ${p.read}</p>
     </div>
   </header>
   <div class="narrow">
     <article>
 ${body}
     </article>
+${team}
 ${cta}
   </div>`,
   });
@@ -230,6 +252,7 @@ const idx = page({
     <ul class="posts">
 ${list}
     </ul>
+${team}
 ${cta}
   </div>`,
 });

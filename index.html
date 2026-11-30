@@ -126,6 +126,10 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .who{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
   .who .card::before{background:var(--pink)}
   .who .card h3{font-size:1.3rem}
+  .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:2px}
+  .who.crew{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+  .crew .card h3{font-size:1.6rem}
+  .crew .card p{color:var(--muted)}
 
   /* form */
   .signup{position:relative;overflow:hidden}
@@ -254,6 +258,32 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <article class="card"><h3>Athletes</h3><p>Middle school, high school, AAU and college players.</p></article>
         <article class="card"><h3>Want to dunk</h3><p>Or just get up higher for rebounds, blocks and finishes.</p></article>
         <article class="card"><h3>All levels</h3><p>Pick easier variations if you're new to training, and get coaching when you need it.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREW -->
+  <section class="band" id="crew">
+    <div class="wrap">
+      <p class="eyebrow">Meet the team</p>
+      <h2 class="display">Built by athletes.</h2>
+      <p class="sub">Bounce Method was created by a player who trained his way from not dunking to dunking consistently, alongside athletes who play above the rim.</p>
+      <div class="who crew">
+        <article class="card">
+          <span class="role">Founder · 18</span>
+          <h3>Tyler Murray</h3>
+          <p>Tyler began playing basketball two years ago without being able to dunk. Through structured strength, power and jump training, he now dunks consistently. He founded Bounce Method to give athletes a clear, structured plan in place of random workout videos.</p>
+        </article>
+        <article class="card">
+          <span class="role">Athlete · 17</span>
+          <h3>Johnny Lazaridis</h3>
+          <p>Johnny is known for his windmill dunks and frequent in-game finishes above the rim. He trains with the same strength and plyometric methods that Bounce Method is built on.</p>
+        </article>
+        <article class="card">
+          <span class="role">Athlete · 17</span>
+          <h3>Max Urbanek</h3>
+          <p>Max is an explosive athlete with the windmill dunk in his arsenal. His training includes several of the workouts featured in Bounce Method.</p>
+        </article>
       </div>
     </div>
   </section>
