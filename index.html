@@ -127,7 +127,13 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .who .card::before{background:var(--pink)}
   .who .card h3{font-size:1.3rem}
   .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:2px}
-  .who.crew{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+  .who.crew{grid-template-columns:1fr}
+  @media(min-width:900px){.who.crew{grid-template-columns:1fr 1fr}}
+  .crew .founder{grid-column:1/-1}
+  .crew .founder p{max-width:68ch}
+  .crew .athlete{display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto auto 1fr;column-gap:22px;align-content:start}
+  .crew .athlete .yt{grid-row:1/span 3;margin-bottom:0}
+  @media(max-width:540px){.crew .athlete{display:block}.crew .athlete .yt{margin-bottom:16px}}
   .crew .card h3{font-size:1.6rem}
   .crew .card p{color:var(--muted)}
   .yt{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:10px;overflow:hidden;background:#000;cursor:pointer}
@@ -277,12 +283,12 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       <h2 class="display">Built by athletes.</h2>
       <p class="sub">Bounce Method was created by a player who trained his way from not dunking to dunking consistently, alongside athletes who play above the rim.</p>
       <div class="who crew">
-        <article class="card">
+        <article class="card founder">
           <span class="role">Founder · 18</span>
           <h3>Tyler Murray</h3>
           <p>Tyler wasn't always able to dunk. Through structured strength, power and jump training, he now dunks consistently. He founded Bounce Method to give athletes a clear, structured plan in place of random workout videos.</p>
         </article>
-        <article class="card">
+        <article class="card athlete">
           <button class="yt" type="button" data-id="3_9z8xlKJBU" aria-label="Play video: Johnny Lazaridis dunking">
             <img src="/images/johnny-lazaridis-dunk.webp" width="420" height="747" alt="Johnny Lazaridis driving to the basket" loading="lazy">
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -291,7 +297,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
           <h3>Johnny Lazaridis</h3>
           <p>Johnny is known for his windmill dunks and frequent in-game finishes above the rim. He trains with the same strength and plyometric methods that Bounce Method is built on.</p>
         </article>
-        <article class="card">
+        <article class="card athlete">
           <button class="yt" type="button" data-id="Y3FOWioekHk" aria-label="Play video: Max Urbanek dunking">
             <img src="/images/max-urbanek-dunk.jpg" width="540" height="960" alt="Max Urbanek dribbling toward the hoop" loading="lazy">
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>

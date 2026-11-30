@@ -80,6 +80,10 @@ const css = `
   .card p{color:var(--muted);font-size:.93rem;margin:0}
   .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
   .crew .yt{margin-bottom:16px;border-radius:10px}
+  .who.crew{grid-template-columns:1fr}
+  .crew .athlete{display:grid;grid-template-columns:180px 1fr;grid-template-rows:auto auto 1fr;column-gap:20px;align-content:start}
+  .crew .athlete .yt{grid-row:1/span 3;margin-bottom:0}
+  @media(max-width:540px){.crew .athlete{display:block}.crew .athlete .yt{margin-bottom:16px}}
   .crew .yt .play{width:56px;height:56px;margin:-28px 0 0 -28px}
   .crew .yt .play svg{width:26px;height:26px}
   .author{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:36px 0 0}
