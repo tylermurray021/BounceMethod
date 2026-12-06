@@ -85,6 +85,8 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .chips li b{color:var(--orange)}
   .hero-grid{display:grid;gap:40px;align-items:center}
   @media(min-width:860px){.hero-grid{grid-template-columns:1.1fr 1fr}}
+  .cover.me{margin-right:0}
+  @media(max-width:859px){.cover.me{width:150px;margin-right:12px}}
   /* player photo (transparent PNG): pushed to the right edge of the screen so the rim hangs off it */
   .cover{justify-self:end;margin-right:calc((100vw - min(1100px,100vw - 32px)) / -2 - 70px)}
   .cover img{display:block;width:auto;height:min(680px,calc(100vh - 150px))}
@@ -227,8 +229,8 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <li><b>2</b> rest days</li>
       </ul>
       </div>
-      <figure class="cover">
-        <img src="/images/tyler-murray.jpg" width="540" height="960" fetchpriority="high" alt="Tyler Murray holding the ball during a game">
+      <figure class="cover me">
+        <img src="/images/tyler-murray-cutout.webp" width="326" height="808" fetchpriority="high" alt="Tyler Murray holding a basketball">
       </figure>
     </div>
   </section>
