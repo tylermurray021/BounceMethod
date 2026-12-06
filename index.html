@@ -212,6 +212,64 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 
 <main id="top">
 
+  <!-- TRAINING -->
+  <section class="signup" id="training">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">Training</p>
+        <h2 class="display">Train with Bounce Method.</h2>
+        <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
+        <p class="eyebrow" style="margin-top:28px">What we work on</p>
+        <ul class="perks" style="margin-top:12px;grid-template-columns:1fr 1fr">
+          <li>Finishing</li>
+          <li>Footwork</li>
+          <li>Ball handling</li>
+          <li>Shooting</li>
+          <li>Basketball IQ</li>
+          <li>Confidence</li>
+        </ul>
+        <div class="crew" style="margin-top:28px">
+          <article class="card founder">
+            <img class="photo" src="/images/tyler-murray.jpg" width="540" height="960" alt="Tyler Murray holding the ball during a game" loading="lazy">
+            <span class="role">Your coach</span>
+            <h3>Tyler Murray</h3>
+            <ul class="perks" style="margin-top:8px">
+              <li>Newsome High School varsity basketball player, class of 2027</li>
+              <li>Varsity starter and Coaches Award recipient</li>
+              <li>50+ hours of experience training younger basketball players</li>
+              <li>Founder of Bounce Method</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <form id="training-form" action="/api/lead" method="post" novalidate>
+        <input type="hidden" name="form_type" value="training">
+        <label for="t_phone">Phone
+          <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
+        </label>
+        <label for="t_email">Email address
+          <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
+        </label>
+        <label for="t_message">Message
+          <textarea id="t_message" name="message" maxlength="1000"></textarea>
+        </label>
+
+        <!-- Honeypot: real people never see or fill this. Bots usually do. -->
+        <div class="hp" aria-hidden="true">
+          <label for="t_website">Leave this field empty
+            <input id="t_website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
+
+        <button class="btn" type="submit" id="t-submit-btn">Send it</button>
+        <p class="status" id="t-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
@@ -281,64 +339,6 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <article class="card"><h3>Want to dunk</h3><p>Or just get up higher for rebounds, blocks and finishes.</p></article>
         <article class="card"><h3>All levels</h3><p>Pick easier variations if you're new to training, and get coaching when you need it.</p></article>
       </div>
-    </div>
-  </section>
-
-  <!-- TRAINING -->
-  <section class="signup" id="training">
-    <div class="wrap grid">
-      <div>
-        <p class="eyebrow">Training</p>
-        <h2 class="display">Train with Bounce Method.</h2>
-        <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
-        <p class="eyebrow" style="margin-top:28px">What we work on</p>
-        <ul class="perks" style="margin-top:12px;grid-template-columns:1fr 1fr">
-          <li>Finishing</li>
-          <li>Footwork</li>
-          <li>Ball handling</li>
-          <li>Shooting</li>
-          <li>Basketball IQ</li>
-          <li>Confidence</li>
-        </ul>
-        <div class="crew" style="margin-top:28px">
-          <article class="card founder">
-            <img class="photo" src="/images/tyler-murray.jpg" width="540" height="960" alt="Tyler Murray holding the ball during a game" loading="lazy">
-            <span class="role">Your coach</span>
-            <h3>Tyler Murray</h3>
-            <ul class="perks" style="margin-top:8px">
-              <li>Newsome High School varsity basketball player, class of 2027</li>
-              <li>Varsity starter and Coaches Award recipient</li>
-              <li>50+ hours of experience training younger basketball players</li>
-              <li>Founder of Bounce Method</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-
-      <form id="training-form" action="/api/lead" method="post" novalidate>
-        <input type="hidden" name="form_type" value="training">
-        <label for="t_phone">Phone
-          <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
-        </label>
-        <label for="t_email">Email address
-          <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
-        </label>
-        <label for="t_message">Message
-          <textarea id="t_message" name="message" maxlength="1000"></textarea>
-        </label>
-
-        <!-- Honeypot: real people never see or fill this. Bots usually do. -->
-        <div class="hp" aria-hidden="true">
-          <label for="t_website">Leave this field empty
-            <input id="t_website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </label>
-        </div>
-
-        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
-
-        <button class="btn" type="submit" id="t-submit-btn">Send it</button>
-        <p class="status" id="t-status" role="status" aria-live="polite"></p>
-      </form>
     </div>
   </section>
 
