@@ -61,6 +61,8 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .btn .short{display:none}
   @media(max-width:374px){.bar .btn .long{display:none}.bar .btn .short{display:inline}}
   .footlinks a{color:var(--text)}
+  .trainbar{display:block;padding:9px 16px;background:var(--btn);color:#fff;text-align:center;text-decoration:none;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+  .trainbar:hover{color:#fff;text-decoration:underline}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.5rem;border:0;border-radius:10px;background:var(--btn);color:#fff;font:800 .95rem Inter,"Inter Fallback",sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
   .btn:hover{background:var(--btn-hover);transform:translateY(-2px)}
   .btn:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
@@ -195,6 +197,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WWXHVGGR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
+<a class="trainbar" href="#training">Train with Bounce Method &rarr;</a>
 <header class="bar">
   <div class="wrap">
     <a class="logo" href="#top">Bounce <span>Method</span></a>
@@ -314,6 +317,42 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
     </div>
   </section>
 
+  <!-- TRAINING -->
+  <section class="signup" id="training">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">Training</p>
+        <h2 class="display">Train with Bounce Method.</h2>
+        <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
+      </div>
+
+      <form id="training-form" action="/api/lead" method="post" novalidate>
+        <input type="hidden" name="form_type" value="training">
+        <label for="t_phone">Phone
+          <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
+        </label>
+        <label for="t_email">Email address
+          <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
+        </label>
+        <label for="t_message">Message
+          <textarea id="t_message" name="message" maxlength="1000"></textarea>
+        </label>
+
+        <!-- Honeypot: real people never see or fill this. Bots usually do. -->
+        <div class="hp" aria-hidden="true">
+          <label for="t_website">Leave this field empty
+            <input id="t_website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
+
+        <button class="btn" type="submit" id="t-submit-btn">Send it</button>
+        <p class="status" id="t-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <!-- FORM -->
   <section class="signup" id="get-the-program">
     <div class="wrap grid">
@@ -417,10 +456,12 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       if (entries[0].isIntersecting) { loadTurnstile(); io.disconnect(); }
     }, { rootMargin: '800px 0px' });
     io.observe(form);
+    io.observe(document.getElementById('training-form'));
   } else {
     loadTurnstile();
   }
   form.addEventListener('focusin', loadTurnstile);
+  document.getElementById('training-form').addEventListener('focusin', loadTurnstile);
 
   function say(msg, kind) {
     statusEl.textContent = msg;
@@ -456,6 +497,43 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       })
       .catch(function () { say('Could not send. Check your connection and try again.', 'err'); })
       .then(function () { btn.disabled = false; btn.textContent = 'Send my question'; });
+  });
+
+  // Training sign-up form (phone, email, message). Goes to the same /api/lead, marked as training.
+  var tForm = document.getElementById('training-form');
+  var tBtn = document.getElementById('t-submit-btn');
+  var tStatus = document.getElementById('t-status');
+  var tCaptcha = tForm.querySelector('.cf-turnstile');
+
+  function tSay(msg, kind) {
+    tStatus.textContent = msg;
+    tStatus.className = 'status' + (kind ? ' ' + kind : '');
+  }
+
+  tForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    tSay('', '');
+
+    var f = tForm.elements;
+    if (f.phone.value.replace(/\D/g, '').length < 7) return tSay('Please enter a valid phone number.', 'err');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) return tSay('Please enter a valid email address.', 'err');
+
+    tBtn.disabled = true;
+    tBtn.textContent = 'Sending...';
+
+    fetch(tForm.action, { method: 'POST', body: new FormData(tForm) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (res.ok) {
+          tForm.reset();
+          tSay("Thanks! We got your message and will reach out about training soon.", 'ok');
+        } else {
+          tSay(res.d.error || 'Something went wrong. Please try again.', 'err');
+        }
+        if (window.turnstile) window.turnstile.reset(tCaptcha);
+      })
+      .catch(function () { tSay('Could not send. Check your connection and try again.', 'err'); })
+      .then(function () { tBtn.disabled = false; tBtn.textContent = 'Send it'; });
   });
 })();
 

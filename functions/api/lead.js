@@ -49,13 +49,17 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return json({ ok: true });
   }
 
+  // The training section's form only asks for phone, email and message.
+  const isTraining = clean(form.get('form_type'), 20) === 'training';
+
   const lead = {
-    first_name: clean(form.get('first_name'), 60),
-    last_name: clean(form.get('last_name'), 60),
+    first_name: isTraining ? 'TRAINING' : clean(form.get('first_name'), 60),
+    last_name: isTraining ? 'SIGN-UP' : clean(form.get('last_name'), 60),
     email: clean(form.get('email'), 120).toLowerCase(),
     phone: clean(form.get('phone'), 30),
     message: String(form.get('message') ?? '').trim().slice(0, 1000),
   };
+  if (isTraining) lead.message = `[Training] ${lead.message}`.trim();
 
   if (!lead.first_name || !lead.last_name) return json({ error: 'Please enter your first and last name.' }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) return json({ error: 'Please enter a valid email address.' }, 400);
@@ -103,7 +107,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   // Save the lead.
   if (!env.LEADS) return json({ error: 'Form is not fully set up yet.' }, 500);
 
-  const id = `lead:${new Date().toISOString()}:${crypto.randomUUID().slice(0, 8)}`;
+  const id = `${isTraining ? 'training' : 'lead'}:${new Date().toISOString()}:${crypto.randomUUID().slice(0, 8)}`;
   await env.LEADS.put(
     id,
     JSON.stringify({ ...lead, email_check: emailStatus, received_at: new Date().toISOString() })
