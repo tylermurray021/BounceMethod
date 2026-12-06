@@ -158,7 +158,33 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .signup{isolation:isolate}
   .signup .grid{display:grid;gap:38px;grid-template-columns:1fr}
   @media(min-width:900px){.signup .grid{grid-template-columns:1fr 1.1fr;align-items:start}}
-  .perks{list-style:none;margin-top:20px;display:grid;gap:10px}
+  /* training (top of page) */
+  .tr .tr-hero{display:grid;gap:24px;align-items:end}
+  @media(min-width:900px){.tr .tr-hero{grid-template-columns:1.25fr .75fr}}
+  .tr-title{font-size:clamp(2.8rem,8vw,5.4rem);margin:12px 0 16px}
+  .tr-title em{font-style:normal;color:var(--orange)}
+  .tr-label{font-weight:800;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .tr-skills{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:36px}
+  @media(min-width:560px){.tr-skills{grid-template-columns:repeat(3,1fr)}}
+  .tr-skills li{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-weight:700}
+  .tr-skills li span{font-family:Anton,"Anton Fallback",Impact,sans-serif;color:var(--orange);font-size:1.05rem}
+  .tr-coach{margin-bottom:32px}
+  .tr-coach h3{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:10px}
+  .tr-coach dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+  .tr-coach dl div:last-child{border-bottom:1px solid var(--line)}
+  .tr-coach dt{font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);padding-top:3px}
+  .tr-coach dd{font-weight:600}
+  .tr-photo img{display:block;height:min(640px,calc(100vh - 120px));width:auto;margin-left:auto}
+  .tr-form-row{margin-top:64px}
+  .tr-form-title{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
+  @media(max-width:899px){
+    .tr .tr-hero{position:relative}
+    .tr-photo{position:absolute;top:0;right:-8px;z-index:-1;opacity:.9}
+    .tr-photo img{height:300px}
+    .tr-copy{position:relative}
+    .tr-title,.tr .sub{max-width:62%}
+  }
+  @media(max-width:520px){.tr-coach dl div{grid-template-columns:1fr;gap:2px}}  .perks{list-style:none;margin-top:20px;display:grid;gap:10px}
   .perks li{padding-left:28px;position:relative;font-weight:600}
   .perks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;border:3px solid var(--orange)}
   form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:16px}
@@ -213,36 +239,47 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 <main id="top">
 
   <!-- TRAINING -->
-  <section class="signup" id="training">
-    <div class="wrap grid">
-      <div>
-        <p class="eyebrow">Training</p>
-        <h2 class="display">Train with Bounce Method.</h2>
-        <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
-        <p class="eyebrow" style="margin-top:28px">What we work on</p>
-        <ul class="perks" style="margin-top:12px;grid-template-columns:1fr 1fr">
-          <li>Finishing</li>
-          <li>Footwork</li>
-          <li>Ball handling</li>
-          <li>Shooting</li>
-          <li>Basketball IQ</li>
-          <li>Confidence</li>
-        </ul>
-        <div class="crew" style="margin-top:28px">
-          <article class="card founder">
-            <img class="photo" src="/images/tyler-murray.jpg" width="540" height="960" alt="Tyler Murray holding the ball during a game" loading="lazy">
-            <span class="role">Your coach</span>
-            <h3>Tyler Murray</h3>
-            <ul class="perks" style="margin-top:8px">
-              <li>Newsome High School varsity basketball player, class of 2027</li>
-              <li>Varsity starter and Coaches Award recipient</li>
-              <li>50+ hours of experience training younger basketball players</li>
-              <li>Founder of Bounce Method</li>
-            </ul>
-          </article>
+  <section class="signup tr" id="training">
+    <div class="wrap">
+      <div class="tr-hero">
+        <div class="tr-copy">
+          <p class="eyebrow">In-person training</p>
+          <h2 class="display tr-title">Train with Bounce <em>Method.</em></h2>
+          <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
+
+          <p class="tr-label">What we work on</p>
+          <ol class="tr-skills">
+            <li><span>01</span>Finishing</li>
+            <li><span>02</span>Footwork</li>
+            <li><span>03</span>Ball handling</li>
+            <li><span>04</span>Shooting</li>
+            <li><span>05</span>Basketball IQ</li>
+            <li><span>06</span>Confidence</li>
+          </ol>
+
+          <div class="tr-coach">
+            <p class="tr-label">Your coach</p>
+            <h3 class="display">Tyler Murray</h3>
+            <dl>
+              <div><dt>Plays</dt><dd>Newsome High School varsity, class of 2027</dd></div>
+              <div><dt>Honors</dt><dd>Varsity starter, Coaches Award recipient</dd></div>
+              <div><dt>Coaching</dt><dd>50+ hours training younger players</dd></div>
+              <div><dt>Founder</dt><dd>Bounce Method</dd></div>
+            </dl>
+          </div>
+
+          <a class="btn" href="#training-form">Request a spot</a>
         </div>
+        <figure class="tr-photo">
+          <img src="/images/tyler-murray-cutout.webp" width="326" height="808" fetchpriority="high" alt="Tyler Murray holding a basketball">
+        </figure>
       </div>
 
+      <div class="grid tr-form-row">
+        <div>
+          <h3 class="display tr-form-title">Request a spot</h3>
+          <p class="sub" style="margin-bottom:0">Send your phone, email and a quick message. Tyler will get back to you to set up the first session.</p>
+        </div>
       <form id="training-form" action="/api/lead" method="post" novalidate>
         <input type="hidden" name="form_type" value="training">
         <label for="t_phone">Phone
@@ -267,6 +304,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <button class="btn" type="submit" id="t-submit-btn">Send it</button>
         <p class="status" id="t-status" role="status" aria-live="polite"></p>
       </form>
+    </div>
     </div>
   </section>
 
