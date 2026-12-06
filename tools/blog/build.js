@@ -199,7 +199,7 @@ const cta = `    <aside class="cta" aria-labelledby="cta-title">
 const author = `      <aside class="author" aria-label="About the author">
         <p class="author-label">About the author</p>
         <p class="author-name">Tyler Murray</p>
-        <p>Tyler Murray is the founder of Bounce Method. He wasn't always able to dunk. By combining strength, power and jump training, he now dunks consistently. He created Bounce Method to give athletes a clear, structured program built on established training principles. <a href="/#crew">Meet the team</a>.</p>
+        <p>Tyler Murray is the founder of Bounce Method. He wasn't always able to dunk. By combining strength, power and jump training, he now dunks consistently. He created Bounce Method to give athletes a clear, structured program built on established training principles.</p>
         <p>Follow his training on <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener">Instagram</a> @bounce.method.</p>
       </aside>`;
 
@@ -212,13 +212,6 @@ function faqFrom(body) {
     .map(x => ({ '@type': 'Question', name: strip(x[1]), acceptedAnswer: { '@type': 'Answer', text: strip(x[2]) } }));
   return qa.length ? { '@type': 'FAQPage', mainEntity: qa } : null;
 }
-
-// "Meet the team" block, copied from the home page so both stay in sync.
-const team = `    <section class="team" aria-labelledby="team-title">
-      <p class="eyebrow">Meet the team</p>
-      <h2 class="display" id="team-title">Built by athletes.</h2>
-      ${home.match(/<div class="who crew">[\s\S]*?<\/article>\s*<\/div>/)[0]}
-    </section>`;
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
@@ -251,7 +244,7 @@ for (const p of posts) {
         {
           '@type': 'BlogPosting', headline: p.title, description: p.desc,
           datePublished: p.date, dateModified: p.date, mainEntityOfPage: url, url,
-          author: { '@type': 'Person', name: 'Tyler Murray', url: BASE + '/#crew' },
+          author: { '@type': 'Person', name: 'Tyler Murray', url: BASE + '/' },
           publisher: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' },
           image: BASE + '/images/bounce-method-player.webp', inLanguage: 'en',
         },
@@ -278,7 +271,6 @@ for (const p of posts) {
 ${body}
 ${author}
     </article>
-${team}
 ${cta}
   </div>`,
   });
@@ -309,7 +301,6 @@ const idx = page({
     <ul class="posts">
 ${list}
     </ul>
-${team}
 ${cta}
   </div>`,
 });
