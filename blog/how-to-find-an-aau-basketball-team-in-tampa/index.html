@@ -75,6 +75,14 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .toc a:hover{color:var(--orange)}
   .callout{border:1px solid var(--orange);background:rgba(255,77,26,.08);border-radius:var(--radius);padding:18px 22px;margin:28px 0}
   .callout p{margin:0;color:var(--text)}
+  .clubs{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
+  .club{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.02)}
+  .club-badge{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,77,26,.12);border:1.5px solid var(--orange);color:var(--orange);font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1rem;letter-spacing:.02em}
+  .club-badge img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+  .club h3{margin:0 0 4px}
+  .club p{margin:0 0 6px}
+  .club .club-meta{font-size:.88rem;color:var(--muted);font-weight:600}
+  .club .club-links{margin:0;font-size:.92rem}
   .callout .sig{display:block;margin-top:10px;font-size:.92rem;color:var(--muted)}
   .table-wrap{overflow-x:auto;margin:0 0 20px;border:1px solid var(--line);border-radius:var(--radius)}
   table{width:100%;border-collapse:collapse;font-size:.95rem}
@@ -191,6 +199,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
           <li><a href="#what-is-aau">What AAU basketball is (and isn't)</a></li>
           <li><a href="#ready">Is your child ready for AAU?</a></li>
           <li><a href="#find">How to find an AAU team in Tampa: 5 steps</a></li>
+          <li><a href="#clubs">Well-known AAU clubs in Tampa Bay</a></li>
           <li><a href="#tryouts">When AAU tryouts happen</a></li>
           <li><a href="#cost">How much AAU basketball costs</a></li>
           <li><a href="#questions">10 questions to ask before you commit</a></li>
@@ -239,6 +248,47 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 
       <h3>5. Shortlist 3 to 5 clubs and sign up for tryouts</h3>
       <p>Pick the clubs that fit your child's age, level and your family's budget and driving radius. Then register for tryouts, which often fill up and usually have a small fee.</p>
+
+      <h2 id="clubs">Well-known AAU clubs in Tampa Bay</h2>
+      <p>These are four established youth club programs I know from playing basketball in the Tampa Bay area. This isn't a ranking, and it isn't every good club. Rosters, coaches and age groups change every season, so contact each one directly and use the <a href="#questions">10 questions below</a> before you sign up.</p>
+      <ul class="clubs">
+          <li class="club">
+            <span class="club-badge" aria-hidden="true">LS</span>
+            <div>
+              <h3>Lithia Select</h3>
+              <p class="club-meta">Lithia / FishHawk &middot; Boys and girls teams, about 11U&ndash;17U</p>
+              <p>An AAU program serving FishHawk and the surrounding communities. A natural first call for families in Lithia, FishHawk and Riverview.</p>
+              <p class="club-links"><a href="https://www.instagram.com/lithia_select/" target="_blank" rel="noopener">Instagram</a></p>
+            </div>
+          </li>
+          <li class="club">
+            <span class="club-badge" aria-hidden="true">XPC</span>
+            <div>
+              <h3>XPC Elite</h3>
+              <p class="club-meta">Brandon &middot; Teams listed from about 11U&ndash;17U</p>
+              <p>A Brandon-based youth club program with teams across middle school and high school grad classes.</p>
+              <p class="club-links"><a href="https://prephoops.com/program/xpc-elite/" target="_blank" rel="noopener">Prep Hoops profile</a></p>
+            </div>
+          </li>
+          <li class="club">
+            <span class="club-badge" aria-hidden="true">TNBA</span>
+            <div>
+              <h3>TNBA Tampa</h3>
+              <p class="club-meta">Seffner / Tampa (also an Orlando branch) &middot; Middle school through high school</p>
+              <p>A grassroots program that also runs camps, leagues and tournaments, so it can be a good way to get a feel for the club before tryouts.</p>
+              <p class="club-links"><a href="https://tnbabasketball.com/" target="_blank" rel="noopener">Website</a> &middot; <a href="https://www.instagram.com/tnba_tampa/" target="_blank" rel="noopener">Instagram</a></p>
+            </div>
+          </li>
+          <li class="club">
+            <span class="club-badge" aria-hidden="true">FBH</span>
+            <div>
+              <h3>Florida BayHawks</h3>
+              <p class="club-meta">Tampa Bay &middot; 5th&ndash;12th grade, boys and girls</p>
+              <p>A nonprofit club program (also known as the Tampa BayHawks Basketball Academy) that describes itself as focused on fundamentals. Not to be confused with the adult pro team, the Tampa Bay Hawks.</p>
+              <p class="club-links"><a href="https://www.facebook.com/tampabayhawks/" target="_blank" rel="noopener">Facebook</a></p>
+            </div>
+          </li>
+      </ul>
 
       <h2 id="tryouts">When AAU tryouts happen</h2>
       <p>There's no single national date. Each club sets its own. The most common pattern is a <strong>spring and summer season</strong> with tournaments from about March or April into the summer, and tryouts or player evaluations held a month or two before, often in <strong>January or February</strong>. Always check each club's own dates. Some clubs also run a shorter fall season with tryouts in late summer.</p>
@@ -339,7 +389,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <li>NCSA. <a href="https://www.ncsasports.org/aau/membership" target="_blank" rel="noopener">AAU membership guide</a>.</li>
       </ul>
 
-      <p class="safety">Fees, dates and rules change every season. Confirm current details with the AAU and with each club before you register. This guide is general information, not a recommendation of any specific club.</p>
+      <p class="safety">Fees, dates and rules change every season. Confirm current details with the AAU and with each club before you register. Clubs are listed in no particular order. This guide is general information, not an endorsement of any specific club, and Bounce Method isn't affiliated with any of them.</p>
 
       <aside class="author" aria-label="About the author">
         <p class="author-label">About the author</p>
