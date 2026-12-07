@@ -176,6 +176,14 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .tr-coach dd{font-weight:600}
   .tr-photo img{display:block;height:min(640px,calc(100vh - 120px));width:auto;margin-left:auto}
   .tr-form-row{margin-top:64px}
+  select{width:100%;background:#0e0e10;color:var(--text);border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;font:400 1rem Inter,"Inter Fallback",sans-serif;min-height:50px}
+  select:focus{border-color:var(--orange)}
+  select:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+  .tr-checks{border:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+  .tr-checks legend{font-weight:700;font-size:.85rem;letter-spacing:.04em;margin-bottom:8px;padding:0}
+  .tr-checks label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#0e0e10;font-weight:600;font-size:.92rem;letter-spacing:0;cursor:pointer}
+  .tr-checks label:has(input:checked){border-color:var(--orange);background:rgba(255,77,26,.1)}
+  .tr-checks input{width:18px;height:18px;padding:0;accent-color:var(--orange);flex:none}
   .tr-form-title{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
   @media(max-width:899px){
     .tr .tr-hero{position:relative}
@@ -245,7 +253,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <div class="tr-copy">
           <p class="eyebrow">In-person training</p>
           <h2 class="display tr-title">Train with Bounce <em>Method.</em></h2>
-          <p class="sub">Want to train in person? Leave your phone, email and a message, and we'll reach out.</p>
+          <p class="sub">Want to train in person? Request a spot below and we'll reach out.</p>
 
           <p class="tr-label">What we work on</p>
           <ol class="tr-skills">
@@ -278,18 +286,57 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       <div class="grid tr-form-row">
         <div>
           <h3 class="display tr-form-title">Request a spot</h3>
-          <p class="sub" style="margin-bottom:0">Send your phone, email and a quick message. Tyler will get back to you to set up the first session.</p>
+          <p class="sub" style="margin-bottom:0">Tell us a bit about your player. Tyler will get back to you to set up the first session.</p>
         </div>
       <form id="training-form" action="/api/lead" method="post" novalidate>
         <input type="hidden" name="form_type" value="training">
-        <label for="t_phone">Phone
-          <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
-        </label>
-        <label for="t_email">Email address
-          <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
-        </label>
-        <label for="t_message">Message
-          <textarea id="t_message" name="message" maxlength="1000"></textarea>
+        <div class="row">
+          <label for="t_parent"><span>Your name <small>(parent or guardian)</small></span>
+            <input id="t_parent" name="parent_name" type="text" autocomplete="name" maxlength="60" required>
+          </label>
+          <label for="t_player">Player's name
+            <input id="t_player" name="player_name" type="text" autocomplete="off" maxlength="60" required>
+          </label>
+        </div>
+        <div class="row">
+          <label for="t_age">Player's age or grade
+            <input id="t_age" name="player_age" type="text" maxlength="20" placeholder="e.g. 12 or 7th grade" required>
+          </label>
+          <label for="t_level">Experience level
+            <select id="t_level" name="level" required>
+              <option value="">Choose one</option>
+              <option>Just starting</option>
+              <option>Rec league</option>
+              <option>School team</option>
+              <option>AAU / travel</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <label for="t_phone">Phone
+            <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
+          </label>
+          <label for="t_email">Email address
+            <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
+          </label>
+        </div>
+        <fieldset class="tr-checks">
+          <legend>What they want to work on</legend>
+          <label><input type="checkbox" name="skills" value="Finishing">Finishing</label>
+          <label><input type="checkbox" name="skills" value="Footwork">Footwork</label>
+          <label><input type="checkbox" name="skills" value="Ball handling">Ball handling</label>
+          <label><input type="checkbox" name="skills" value="Shooting">Shooting</label>
+          <label><input type="checkbox" name="skills" value="Basketball IQ">Basketball IQ</label>
+          <label><input type="checkbox" name="skills" value="Confidence">Confidence</label>
+        </fieldset>
+        <fieldset class="tr-checks">
+          <legend>Best days and times</legend>
+          <label><input type="checkbox" name="times" value="Weekday afternoons">Weekday afternoons</label>
+          <label><input type="checkbox" name="times" value="Weekday evenings">Weekday evenings</label>
+          <label><input type="checkbox" name="times" value="Weekends">Weekends</label>
+        </fieldset>
+        <label for="t_message"><span>Message <small>(optional)</small></span>
+          <textarea id="t_message" name="message" maxlength="600" placeholder="Anything else Tyler should know?"></textarea>
         </label>
 
         <!-- Honeypot: real people never see or fill this. Bots usually do. -->
@@ -539,6 +586,10 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
     tSay('', '');
 
     var f = tForm.elements;
+    if (!f.parent_name.value.trim()) return tSay('Please enter your name.', 'err');
+    if (!f.player_name.value.trim()) return tSay("Please enter the player's name.", 'err');
+    if (!f.player_age.value.trim()) return tSay("Please enter the player's age or grade.", 'err');
+    if (!f.level.value) return tSay('Please choose an experience level.', 'err');
     if (f.phone.value.replace(/\D/g, '').length < 7) return tSay('Please enter a valid phone number.', 'err');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) return tSay('Please enter a valid email address.', 'err');
 

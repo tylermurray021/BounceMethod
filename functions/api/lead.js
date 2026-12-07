@@ -53,13 +53,36 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const isTraining = clean(form.get('form_type'), 20) === 'training';
 
   const lead = {
-    first_name: isTraining ? 'TRAINING' : clean(form.get('first_name'), 60),
-    last_name: isTraining ? 'SIGN-UP' : clean(form.get('last_name'), 60),
+    first_name: isTraining ? clean(form.get('parent_name'), 60) : clean(form.get('first_name'), 60),
+    last_name: isTraining ? '(Training)' : clean(form.get('last_name'), 60),
     email: clean(form.get('email'), 120).toLowerCase(),
     phone: clean(form.get('phone'), 30),
     message: String(form.get('message') ?? '').trim().slice(0, 1000),
   };
-  if (isTraining) lead.message = `[Training] ${lead.message}`.trim();
+
+  if (isTraining) {
+    const player = clean(form.get('player_name'), 60);
+    const age = clean(form.get('player_age'), 20);
+    const level = clean(form.get('level'), 30);
+    const list = (k) => form.getAll(k).map((v) => clean(v, 30)).filter(Boolean).join(', ');
+    if (!lead.first_name) return json({ error: 'Please enter your name.' }, 400);
+    if (!player) return json({ error: "Please enter the player's name." }, 400);
+    if (!age) return json({ error: "Please enter the player's age or grade." }, 400);
+    if (!level) return json({ error: 'Please choose an experience level.' }, 400);
+    lead.player_name = player;
+    lead.player_age = age;
+    lead.level = level;
+    lead.skills = list('skills');
+    lead.times = list('times');
+    lead.message = [
+      '[Training]',
+      `Player: ${player}, ${age}`,
+      `Level: ${level}`,
+      lead.skills && `Work on: ${lead.skills}`,
+      lead.times && `Best times: ${lead.times}`,
+      lead.message && `Note: ${lead.message}`,
+    ].filter(Boolean).join(' · ').slice(0, 1500);
+  }
 
   if (!lead.first_name || !lead.last_name) return json({ error: 'Please enter your first and last name.' }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) return json({ error: 'Please enter a valid email address.' }, 400);
