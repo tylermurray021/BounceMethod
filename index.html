@@ -34,9 +34,9 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   @font-face{font-family:"Inter Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Roboto"),local("Roboto-Regular");size-adjust:106.76%;ascent-override:90.74%;descent-override:22.59%;line-gap-override:0%}
   :root{
     --bg:#0b0b0c; --panel:#151517; --panel-2:#1c1c1f; --line:#2a2a2e;
-    --text:#f4f4f5; --muted:#a1a1aa; --orange:#2f6bff; --orange-2:#5b8cff; --pink:#22d3ee;
+    --text:#f4f4f5; --muted:#a1a1aa; --orange:#2563eb; --orange-2:#3b82f6; --pink:#60a5fa;
     /* button orange: dark enough for white button text to pass contrast (4.6:1) */
-    --btn:#2f6bff; --btn-hover:#2558e0;
+    --btn:#2563eb; --btn-hover:#1d4ed8;
     --radius:14px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -73,8 +73,8 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   /* hero */
   .hero{position:relative;overflow:hidden;overflow:clip;padding:40px 0 64px;isolation:isolate}
   .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
-    radial-gradient(900px 500px at 85% 10%,rgba(47,107,255,.28),transparent 60%),
-    radial-gradient(600px 400px at 0% 100%,rgba(34,211,238,.14),transparent 60%),var(--bg)}
+    radial-gradient(900px 500px at 85% 10%,rgba(37,99,235,.28),transparent 60%),
+    radial-gradient(600px 400px at 0% 100%,rgba(96,165,250,.14),transparent 60%),var(--bg)}
   .hero::after{content:"BOUNCE";position:absolute;right:-2%;bottom:-6%;z-index:-1;font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:clamp(9rem,32vw,26rem);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.06);pointer-events:none}
   .hero h1{font-size:clamp(3.6rem,13vw,8.5rem);margin:14px 0 18px}
   .hero h1 em{font-style:normal;color:var(--orange);display:block;transform:skewX(-8deg);transform-origin:left}
@@ -111,7 +111,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .card h3{font-family:Anton,"Anton Fallback",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.5rem;margin:8px 0 6px}
   .card p{color:var(--muted);font-size:.93rem}
   .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange)}
-  .key{margin-top:22px;padding:18px 22px;border:1px solid var(--orange);border-radius:var(--radius);background:rgba(47,107,255,.08);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+  .key{margin-top:22px;padding:18px 22px;border:1px solid var(--orange);border-radius:var(--radius);background:rgba(37,99,235,.08);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
   .key span{color:var(--orange)}
 
   /* week */
@@ -154,7 +154,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 
   /* form */
   .signup{position:relative;overflow:hidden}
-  .signup::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 20% 0%,rgba(47,107,255,.22),transparent 60%);z-index:-1}
+  .signup::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 20% 0%,rgba(37,99,235,.22),transparent 60%);z-index:-1}
   .signup{isolation:isolate}
   .signup .grid{display:grid;gap:38px;grid-template-columns:1fr}
   @media(min-width:900px){.signup .grid{grid-template-columns:1fr 1.1fr;align-items:start}}
@@ -182,7 +182,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .tr-checks{border:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
   .tr-checks legend{font-weight:700;font-size:.85rem;letter-spacing:.04em;margin-bottom:8px;padding:0}
   .tr-checks label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#0e0e10;font-weight:600;font-size:.92rem;letter-spacing:0;cursor:pointer}
-  .tr-checks label:has(input:checked){border-color:var(--orange);background:rgba(47,107,255,.1)}
+  .tr-checks label:has(input:checked){border-color:var(--orange);background:rgba(37,99,235,.1)}
   .tr-checks input{width:18px;height:18px;padding:0;accent-color:var(--orange);flex:none}
   .tr-form-title{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
   @media(max-width:899px){
@@ -231,13 +231,13 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.socials a{transition:none}}
 
   /* ===== Stan-store look: orange-to-pink gradient accents, slanted tags, softer cards ===== */
-  :root{--a1:#2f6bff;--a2:#22d3ee;--grad:linear-gradient(90deg,var(--a1),var(--a2));--ink:#0b0b0c}
+  :root{--a1:#2563eb;--a2:#60a5fa;--grad:linear-gradient(90deg,#3b82f6,#60a5fa);--ink:#ffffff}
   .grad,.hero h1 em,.tr-title em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero h1 em{display:inline-block;padding-right:.12em;text-shadow:none}
   /* section labels become slanted gradient tags */
   .eyebrow{display:inline-block;transform:skewX(-8deg);background:var(--grad);color:var(--ink);padding:6px 12px;border-radius:4px;font-size:.72rem;letter-spacing:.16em}
   /* buttons */
-  .btn{background:var(--grad);color:var(--ink);border-radius:999px;box-shadow:0 10px 34px -12px rgba(47,107,255,.7)}
+  .btn{background:var(--grad);color:var(--ink);border-radius:999px;box-shadow:0 10px 34px -12px rgba(37,99,235,.7)}
   .btn:hover{background:var(--grad);filter:brightness(1.08)}
   .btn.ghost{box-shadow:none;border-radius:999px}
   .btn.ghost:hover{border-color:var(--a1);filter:none}
@@ -254,7 +254,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .card:hover{border-color:#3a3a40}
   .card .num{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:2.8rem}
   .who .card h3{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
-  .key{border:1px solid var(--line);background:linear-gradient(90deg,rgba(47,107,255,.12),rgba(34,211,238,.08));border-radius:18px}
+  .key{border:1px solid var(--line);background:linear-gradient(90deg,rgba(37,99,235,.12),rgba(96,165,250,.08));border-radius:18px}
   .key span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   /* training */
   .tr-skills li{border-radius:14px}
@@ -262,15 +262,15 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .tr-coach{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 24px 8px}
   .tr-coach dl div:last-child{border-bottom:0}
   .tr-coach dt{color:var(--a2)}
-  .tr::after{content:"";position:absolute;right:-200px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.16),transparent 65%);z-index:-1;pointer-events:none}
+  .tr::after{content:"";position:absolute;right:-200px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(96,165,250,.16),transparent 65%);z-index:-1;pointer-events:none}
   .tr-checks label:has(input:checked){border-color:var(--a1)}
   /* week */
   .day{border-radius:14px}
   .day .d{background:var(--grad);color:var(--ink)}
   .day.low .d{background:#2d2d31;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--a2)}
   .day.rest .d{background:#222226;color:var(--muted);box-shadow:none}
-  .tag{border-radius:999px;border-color:transparent;background:rgba(47,107,255,.14);color:var(--a1)}
-  .day.low .tag{background:rgba(34,211,238,.12);color:var(--a2);border-color:transparent}
+  .tag{border-radius:999px;border-color:transparent;background:rgba(37,99,235,.14);color:var(--a1)}
+  .day.low .tag{background:rgba(96,165,250,.12);color:var(--a2);border-color:transparent}
   .day.rest .tag{background:#222226;border-color:transparent}
   /* forms */
   form{border-radius:22px;padding:28px}
@@ -281,6 +281,10 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   footer{position:relative;overflow:hidden;background:#080809}
   footer .logo{justify-content:center}
   .socials a:hover{border-color:var(--a1)}
+  .eyebrow,.toc-title,.author-label,.btn,.btn:hover,.trainbar,.day .d{background:var(--a1)}
+  .btn:hover{background:#1d4ed8;filter:none}
+  .day.low .d{background:#2d2d31;color:var(--text)}
+  .day.rest .d{background:#222226;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -291,7 +295,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 <a class="trainbar" href="#training">Train with Bounce Method &rarr;</a>
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="#top"><svg class="bm" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmA)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmA)">BM</text></svg>Bounce <span>Method</span></a>
+    <a class="logo" href="#top"><svg class="bm" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmA)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmA)">BM</text></svg>Bounce <span>Method</span></a>
     <nav class="topnav" aria-label="Main">
       <a class="navlink" href="/blog/">Blog</a>
       <a class="btn small" href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a>
@@ -521,7 +525,7 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 
 <footer>
   <div class="wrap">
-    <div class="logo" style="font-size:1.8rem"><svg class="bm" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmB)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmB)">BM</text></svg>Bounce <span>Method</span></div>
+    <div class="logo" style="font-size:1.8rem"><svg class="bm" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmB)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmB)">BM</text></svg>Bounce <span>Method</span></div>
     <p style="margin-top:6px">Follow the journey</p>
     <p class="footlinks"><a href="/blog/">Blog</a> · <a href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a></p>
     <nav class="socials" aria-label="Social media">
