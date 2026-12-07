@@ -215,6 +215,15 @@ function faqFrom(body) {
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
+  slug: 'how-to-find-an-aau-basketball-team-in-tampa',
+  title: 'How to Find an AAU Basketball Team in Tampa (2026 Parent Guide)',
+  h1: 'How to find an AAU basketball team in Tampa',
+  desc: 'Find an AAU basketball team in Tampa in 5 steps: the official AAU Club Finder, when tryouts happen, what it costs, 10 questions to ask a club, and how to prepare.',
+  card: 'The 5-step way to find a Tampa AAU team, when tryouts happen, what it really costs, and the 10 questions to ask before you pay.',
+  eyebrow: 'AAU basketball',
+  bodyFile: 'how-to-find-an-aau-basketball-team-in-tampa.html',
+  date: '2026-12-06', dateText: 'December 6, 2026', read: '9 min read',
+}, {
   slug: 'how-high-do-you-need-to-jump-to-dunk',
   title: 'How High Do You Need to Jump to Dunk? (Free Dunk Calculator)',
   h1: 'How high do you need to jump to dunk?',
