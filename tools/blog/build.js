@@ -160,7 +160,7 @@ const css = `
   .video figcaption .aspire{color:var(--orange);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}`;
 
-function page({ title, desc, url, ogType, jsonld, current, body }) {
+function page({ title, desc, url, ogType, jsonld, current, body, image }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -176,7 +176,12 @@ ${gtm}
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:url" content="${url}">
-<meta name="twitter:card" content="summary">
+${image ? `<meta property="og:image" content="${image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${title}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${image}">` : '<meta name="twitter:card" content="summary">'}
 ${icon}
 <link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
@@ -233,13 +238,15 @@ function faqFrom(body) {
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
   slug: 'how-to-find-an-aau-basketball-team-in-tampa',
-  title: 'How to Find an AAU Basketball Team in Tampa (2026 Parent Guide)',
+  title: 'How to Find an AAU Basketball Team in Tampa (2026 Guide)',
+  fullTitle: 'How to Find an AAU Basketball Team in Tampa (2026 Guide)',
+  image: '/images/blog/aau-team-tampa-share.jpg',
   h1: 'How to find an AAU basketball team in Tampa',
   desc: 'Find an AAU basketball team in Tampa in 5 steps: the official AAU Club Finder, when tryouts happen, what it costs, 10 questions to ask a club, and how to prepare.',
   card: 'The 5-step way to find a Tampa AAU team, when tryouts happen, what it really costs, and the 10 questions to ask before you pay.',
   eyebrow: 'AAU basketball',
   bodyFile: 'how-to-find-an-aau-basketball-team-in-tampa.html',
-  date: '2026-12-06', dateText: 'December 6, 2026', read: '9 min read',
+  date: '2026-12-06', dateText: 'December 6, 2026', read: '12 min read',
 }, {
   slug: 'how-high-do-you-need-to-jump-to-dunk',
   title: 'How High Do You Need to Jump to Dunk? (Free Dunk Calculator)',
@@ -264,11 +271,12 @@ for (const p of posts) {
   const url = `${BASE}/blog/${p.slug}/`;
   const body = fs.readFileSync(path.join(S, p.bodyFile), 'utf8').replace(/\r\n/g, '\n');
   const html = page({
-    title: `${p.title} | Bounce Method`, desc: p.desc, url, ogType: 'article', current: 'blog',
+    title: p.fullTitle || `${p.title} | Bounce Method`, desc: p.desc, url, ogType: 'article', current: 'blog',
+    image: p.image ? BASE + p.image : '',
     jsonld: {
       '@context': 'https://schema.org', '@graph': [
         {
-          '@type': 'BlogPosting', headline: p.title, description: p.desc,
+          '@type': 'BlogPosting', headline: p.title, description: p.desc, ...(p.image ? { image: BASE + p.image } : {}),
           datePublished: p.date, dateModified: p.date, mainEntityOfPage: url, url,
           author: { '@type': 'Person', name: 'Tyler Murray', url: BASE + '/' },
           publisher: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' },
