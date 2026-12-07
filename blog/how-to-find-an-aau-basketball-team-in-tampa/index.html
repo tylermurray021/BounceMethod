@@ -75,6 +75,13 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
   .toc a:hover{color:var(--orange)}
   .callout{border:1px solid var(--orange);background:rgba(255,77,26,.08);border-radius:var(--radius);padding:18px 22px;margin:28px 0}
   .callout p{margin:0;color:var(--text)}
+  .quotes{display:grid;gap:12px;margin:0 0 18px}
+  @media(min-width:640px){.quotes{grid-template-columns:1fr 1fr}}
+  .quote{margin:0;padding:18px 20px;border-left:3px solid var(--orange);background:rgba(255,255,255,.03);border-radius:0 var(--radius) var(--radius) 0;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+  .quote blockquote{margin:0}
+  .quote blockquote p{margin:0;font-size:1.08rem;font-weight:700;color:var(--text);line-height:1.45}
+  .quote figcaption{font-size:.88rem;color:var(--muted);line-height:1.5}
+  .quote figcaption strong{color:var(--text)}
   .clubs{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
   .club{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.02)}
   .club-badge{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,77,26,.12);border:1.5px solid var(--orange);color:var(--orange);font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1rem;letter-spacing:.02em}
@@ -234,6 +241,19 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
       <div class="callout">
         <p><strong>A note on younger kids:</strong> The American Academy of Pediatrics recommends that young athletes <a href="https://doi.org/10.1542/peds.2016-2148" target="_blank" rel="noopener">play multiple sports and delay specializing in one sport until late adolescence</a>, and take at least one to two days off a week from their main sport. For most kids under 12, a good rec league plus skill training is plenty. AAU can wait.</p>
       </div>
+
+      <h3>What NBA players say about AAU</h3>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote><p>&ldquo;Horrible, terrible AAU basketball.&rdquo;</p></blockquote>
+          <figcaption><strong>Kobe Bryant</strong>, 2015. He argued that AAU teams don't teach kids the fundamentals of how to play the game. <a href="https://www.espn.com/losangeles/nba/story/_/id/12114523/kobe-bryant-says-european-players-more-skilled-americans-blames-aau" target="_blank" rel="noopener">Read it on ESPN</a></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>AAU gave a lot of today's NBA players a way out of their neighborhoods to compete against the best kids in the country, and it changed their lives.</p></blockquote>
+          <figcaption><strong>Kevin Durant</strong>, who played AAU in Maryland, defending the AAU system (paraphrased). <a href="https://www.chron.com/sports/rockets/article/kevin-durant-aau-europe-21938215.php" target="_blank" rel="noopener">Read it in the Houston Chronicle</a></figcaption>
+        </figure>
+      </div>
+      <p>Both are right. AAU can open real doors, but only when the club actually teaches the game. That's why the coaching and practice questions below matter more than the uniforms or the tournament schedule, and why skill work outside of team practice makes such a difference.</p>
 
       <h2 id="find">How to find an AAU team in Tampa: 5 steps</h2>
 
@@ -398,6 +418,8 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
         <li>Disney Sports. <a href="https://disneyconnect.com/disneysports-press/aau-basketball-championships" target="_blank" rel="noopener">AAU Basketball Championships at ESPN Wide World of Sports Complex</a>.</li>
         <li>Aspen Institute's Project Play. <a href="https://projectplay.org/news/2025/2/24/project-play-survey-family-spending-on-youth-sports-rises-46-over-five-years" target="_blank" rel="noopener">Family spending on youth sports rises 46% over five years</a>, 2025.</li>
         <li>Brenner JS, et al. <a href="https://doi.org/10.1542/peds.2016-2148" target="_blank" rel="noopener">Sports Specialization and Intensive Training in Young Athletes</a>. Pediatrics, 2016.</li>
+        <li>ESPN. <a href="https://www.espn.com/losangeles/nba/story/_/id/12114523/kobe-bryant-says-european-players-more-skilled-americans-blames-aau" target="_blank" rel="noopener">Kobe rips AAU: Europe players more skillful</a>, January 2015.</li>
+        <li>Houston Chronicle. <a href="https://www.chron.com/sports/rockets/article/kevin-durant-aau-europe-21938215.php" target="_blank" rel="noopener">Kevin Durant talks AAU criticism, European pipeline</a>.</li>
         <li>NCAA. <a href="https://ncaaorg.s3.amazonaws.com/compliance/recruiting/calendar/2026-27/2026-27D1Rec_MBBRecruitingCalendar.pdf" target="_blank" rel="noopener">2026-27 Division I Men's Basketball Recruiting Calendar</a>.</li>
         <li>Coaching Youth Hoops. <a href="https://www.youtube.com/watch?v=g0vYt6-LYTA" target="_blank" rel="noopener">What Parents Should Know Before Joining AAU Basketball</a> (video).</li>
         <li>NCSA. <a href="https://www.ncsasports.org/aau/membership" target="_blank" rel="noopener">AAU membership guide</a>.</li>
