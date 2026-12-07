@@ -338,16 +338,16 @@ const list = posts.map(q => `      <li class="post">
       </li>`).join('\n');
 
 const idx = page({
-  title: 'Blog: Vertical Jump Training Tips for Basketball | Bounce Method',
-  desc: 'Vertical jump training tips for basketball players: strength, power, elasticity, speed and jump technique, from the Bounce Method program.',
+  title: 'The Bounce Method Playbook: Basketball Tips for Players and Parents',
+  desc: 'Training tips for basketball players and guides for parents raising a hooper, from jumping higher to finding the right AAU team in Tampa.',
   url: BASE + '/blog/', ogType: 'website', current: 'blog',
   jsonld: { '@context': 'https://schema.org', '@type': 'Blog', name: 'Bounce Method Blog', url: BASE + '/blog/', publisher: { '@type': 'Organization', name: 'Bounce Method', url: BASE + '/' } },
   body: `  <header class="page-head">
     <div class="narrow">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
-      <p class="eyebrow">The Bounce Method blog</p>
-      <h1 class="display">Jump higher. Play higher.</h1>
-      <p class="meta">Training tips for hoopers who want more bounce: strength, power, elasticity, speed and jump technique.</p>
+      <p class="eyebrow">For players and parents</p>
+      <h1 class="display">The Bounce Method playbook.</h1>
+      <p class="meta">Training tips for players who want to get better, and guides for parents raising a hooper, from jumping higher to finding the right AAU team in Tampa.</p>
     </div>
   </header>
   <div class="narrow">
