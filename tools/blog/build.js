@@ -256,6 +256,16 @@ function faqFrom(body) {
 
 // To add an article: add an entry here and a matching <slug>.html body file in tools/blog/articles/.
 const posts = [{
+  slug: 'how-to-prepare-for-high-school-basketball-tryouts-in-tampa',
+  title: 'How to Prepare for High School Basketball Tryouts in Tampa',
+  fullTitle: 'How to Prepare for High School Basketball Tryouts in Tampa (2027 Guide)',
+  h1: 'How to prepare for high school basketball tryouts in Tampa',
+  desc: 'When Tampa and Hillsborough County high school basketball tryouts happen, the physical and paperwork you need, the 2.0 GPA rule, what coaches look for, and a month-by-month plan.',
+  card: 'When tryouts happen, the paperwork and grades you need in Hillsborough County, what coaches really look for, and a month-by-month plan to make the team.',
+  eyebrow: 'High school tryouts',
+  bodyFile: 'how-to-prepare-for-high-school-basketball-tryouts-in-tampa.html',
+  date: '2026-12-12', dateText: 'December 12, 2026', read: '11 min read',
+}, {
   slug: 'how-to-find-an-aau-basketball-team-in-tampa',
   title: 'How to Find an AAU Basketball Team in Tampa (2026 Guide)',
   fullTitle: 'How to Find an AAU Basketball Team in Tampa (2026 Guide)',
