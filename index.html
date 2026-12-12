@@ -11,281 +11,315 @@ ev.forEach(function(e){w.addEventListener(e,load,{capture:true,passive:true,once
 w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,'GTM-WWXHVGGR');</script>
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bounce Method | Basketball Vertical Jump Program</title>
-<meta name="description" content="The complete basketball vertical jump training program. Build strength, develop explosiveness, and jump higher with a simple weekly plan.">
-<meta name="theme-color" content="#0b0b0c">
-<meta property="og:title" content="Bounce Method | Jump Higher">
-<meta property="og:description" content="The complete basketball vertical jump training program for athletes.">
+<title>Bounce Method | Basketball Skills Training in Tampa</title>
+<meta name="description" content="One-on-one basketball skills training in FishHawk, Lithia and Tampa with Tyler Murray: finishing, footwork, ball handling, shooting, basketball IQ and confidence.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Bounce Method | Basketball Skills Training in Tampa">
+<meta property="og:description" content="One-on-one basketball skills training in FishHawk, Lithia and Tampa with Tyler Murray: finishing, footwork, ball handling, shooting, basketball IQ and confidence.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bouncemethod.net/">
 <meta property="og:site_name" content="Bounce Method">
+<meta property="og:image" content="https://bouncemethod.net/images/tyler-murray.jpg">
 <link rel="canonical" href="https://bouncemethod.net/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bouncemethod.net/#org","name":"Bounce Method","url":"https://bouncemethod.net/","description":"Basketball vertical jump training program for athletes.","sameAs":["https://www.tiktok.com/@bounce.method","https://www.instagram.com/bounce.method/"]},{"@type":"WebSite","name":"Bounce Method","url":"https://bouncemethod.net/","publisher":{"@id":"https://bouncemethod.net/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bouncemethod.net/#org","name":"Bounce Method","url":"https://bouncemethod.net/","description":"One-on-one basketball skills training in FishHawk, Lithia and Tampa, Florida, coached by Tyler Murray.","founder":{"@type":"Person","name":"Tyler Murray"},"areaServed":["FishHawk, FL","Lithia, FL","Tampa, FL"],"sameAs":["https://www.tiktok.com/@bounce.method","https://www.instagram.com/bounce.method/"]},{"@type":"WebSite","name":"Bounce Method","url":"https://bouncemethod.net/","publisher":{"@id":"https://bouncemethod.net/#org"}}]}</script>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* fonts are self-hosted (no render-blocking Google Fonts request).
-     Inter uses "optional": if it is not ready the first instant the page draws, the stand-in is kept for that visit, so text never reflows.
-     Anton uses "swap" so the headline always gets its real font; its lines have a fixed height, so swapping it does not move the page. */
-  @font-face{font-family:Anton;src:url(/fonts/anton.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-  @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:optional}
-  /* size-matched stand-ins shown until the real fonts load, so the page doesn't jump when they swap in */
-  @font-face{font-family:"Anton Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Roboto Bold"),local("Roboto-Bold");size-adjust:69.92%;ascent-override:168.24%;descent-override:47.07%;line-gap-override:0%}
-  @font-face{font-family:"Inter Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Roboto"),local("Roboto-Regular");size-adjust:106.76%;ascent-override:90.74%;descent-override:22.59%;line-gap-override:0%}
+  @font-face{font-family:Anton;src:url(/fonts/anton.woff2) format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:400 800;font-display:swap}
   :root{
-    --bg:#0b0b0c; --panel:#151517; --panel-2:#1c1c1f; --line:#2a2a2e;
-    --text:#f4f4f5; --muted:#a1a1aa; --orange:#2563eb; --orange-2:#3b82f6; --pink:#60a5fa;
-    /* button orange: dark enough for white button text to pass contrast (4.6:1) */
-    --btn:#2563eb; --btn-hover:#1d4ed8;
-    --radius:14px;
+    --bg:#09090b;--bg2:#0f0f12;--card:rgba(255,255,255,.035);--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
+    --text:#f5f5f7;--muted:#9a9aa3;--sky:#7cc4ff;--blue:#3b82f6;--glow:rgba(124,196,255,.18);
+    --r:22px;--ease:cubic-bezier(.2,.7,.2,1)
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:Inter,"Inter Fallback",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  [hidden]{display:none!important}
-  .wrap{width:min(1100px,100% - 32px);margin-inline:auto}
-  .display{font-family:Anton,"Anton Fallback",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
-  .eyebrow{font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{background:var(--bg);color:var(--text);font:400 16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+  .label{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .label::before{content:"";width:22px;height:1px;background:var(--sky)}
+  .sky{color:var(--sky)}
+  section{padding:120px 0;position:relative}
+  h2.display{font-size:clamp(2.6rem,7vw,5rem);margin:18px 0 18px}
+  .sub{color:var(--muted);font-size:1.08rem;max-width:52ch}
 
-  /* top bar */
-  .bar{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
-  .logo{white-space:nowrap;font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.5rem;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
-  .logo span{color:var(--orange)}
-  .topnav{display:flex;align-items:center;gap:18px}
-  .navlink{font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--text)}
-  .navlink:hover{color:var(--text)}
-  /* phones: shrink the header a little so Blog fits next to the button */
-  @media(max-width:480px){.bar nav{gap:12px}.bar .logo{font-size:1.3rem}.navlink{font-size:.78rem}.bar .btn.small{padding:0 .8rem;font-size:.72rem}}
-  .btn .short{display:none}
-  @media(max-width:374px){.bar .btn .long{display:none}.bar .btn .short{display:inline}}
-  .footlinks a{color:var(--text)}
-  .trainbar{display:block;padding:9px 16px;background:var(--btn);color:#fff;text-align:center;text-decoration:none;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
-  .trainbar:hover{color:#fff;text-decoration:underline}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.5rem;border:0;border-radius:10px;background:var(--btn);color:#fff;font:800 .95rem Inter,"Inter Fallback",sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
-  .btn:hover{background:var(--btn-hover);transform:translateY(-2px)}
-  .btn:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
-  .btn.small{min-height:40px;padding:0 1.1rem;font-size:.8rem;white-space:nowrap}
-  .btn.ghost{background:transparent;border:2px solid var(--line);color:var(--text)}
-  .btn.ghost:hover{border-color:var(--orange);background:transparent}
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:.95rem;letter-spacing:.01em;transition:transform .25s var(--ease),background .25s,box-shadow .25s;cursor:pointer;border:0;font-family:inherit}
+  .btn-main{background:var(--text);color:#0a0a0a}
+  .btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 40px -12px rgba(124,196,255,.6)}
+  .btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line2)}
+  .btn-ghost:hover{border-color:var(--sky);transform:translateY(-2px)}
+  .btn .arr{transition:transform .25s var(--ease)}
+  .btn:hover .arr{transform:translateX(4px)}
+  a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+
+  /* nav */
+  .nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 10px 0 20px;border-radius:999px;background:rgba(15,15,18,.6);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--line)}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Anton,Impact,sans-serif;font-size:1.25rem;text-transform:uppercase;letter-spacing:.03em}
+  .logo i{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--sky);display:grid;place-items:center;font-style:normal;font-size:.7rem;color:var(--sky)}
+  .nav-links{display:flex;gap:30px;font-size:.9rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--text)}
+  .nav .btn{height:42px;padding:0 20px;font-size:.85rem}
+  @media(max-width:760px){.nav-links{display:none}}
 
   /* hero */
-  .hero{position:relative;overflow:hidden;overflow:clip;padding:40px 0 64px;isolation:isolate}
-  .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
-    radial-gradient(900px 500px at 85% 10%,rgba(37,99,235,.28),transparent 60%),
-    radial-gradient(600px 400px at 0% 100%,rgba(96,165,250,.14),transparent 60%),var(--bg)}
-  .hero::after{content:"BOUNCE";position:absolute;right:-2%;bottom:-6%;z-index:-1;font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:clamp(9rem,32vw,26rem);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.06);pointer-events:none}
-  .hero h1{font-size:clamp(3.6rem,13vw,8.5rem);margin:14px 0 18px}
-  .hero h1 em{font-style:normal;color:var(--orange);display:block;transform:skewX(-8deg);transform-origin:left}
-  .hero p.lead{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:34ch;color:#d4d4d8;margin-bottom:28px}
-  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;list-style:none}
-  .chips li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(21,21,23,.7);font-weight:600;font-size:.85rem}
-  .chips li b{color:var(--orange)}
-  .hero-grid{display:grid;gap:40px;align-items:center}
-  @media(min-width:860px){.hero-grid{grid-template-columns:1.1fr 1fr}}
-  .cover.me{margin-right:0}
-  @media(max-width:859px){.cover.me{width:150px;margin-right:12px}}
-  /* player photo (transparent PNG): pushed to the right edge of the screen so the rim hangs off it */
-  .cover{justify-self:end;margin-right:calc((100vw - min(1100px,100vw - 32px)) / -2 - 70px)}
-  .cover img{display:block;width:auto;height:min(680px,calc(100vh - 150px))}
-  /* phones: player on top with the rim hanging off the right edge, and the
-     "JUMP HIGHER." headline overlapping his legs so he sits behind the letters */
-  @media(max-width:859px){
-    .hero-grid{gap:0}
-    .cover{order:-1;width:min(310px,80vw);margin-right:-70px;position:relative;z-index:0}
-    .cover img{width:100%;height:auto}
-    .hero-grid > div:first-child{position:relative;z-index:1;margin-top:0}
-    .hero h1{text-shadow:0 4px 24px rgba(0,0,0,.55)}
+  .hero{min-height:100svh;padding:0;display:flex;align-items:flex-end;overflow:hidden}
+  .hero-img{position:absolute;inset:0;z-index:0}
+  .hero-img img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 22%;filter:saturate(.9) contrast(1.05)}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 38%,rgba(9,9,11,.55) 60%,rgba(9,9,11,.1) 80%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
+  .hero .wrap{position:relative;z-index:1;padding:130px 0 70px}
+  .hero h1{font-size:clamp(3.6rem,10.5vw,8.4rem);margin:20px 0 22px}
+  .hero h1 span{display:block}
+  .hero h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--text)}
+  .hero .sub{font-size:1.15rem;max-width:40ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .hero-meta{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+  .hero-meta div{border-left:1px solid var(--line2);padding-left:14px}
+  .hero-meta b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:1.7rem;line-height:1}
+  .hero-meta small{color:var(--muted);font-size:.8rem}
+  @media(max-width:760px){
+    .hero{align-items:flex-end}
+    .hero-img img{width:100%;object-position:60% 15%;opacity:.55}
+    .hero-img::after{background:linear-gradient(0deg,var(--bg) 30%,rgba(9,9,11,.45) 70%,rgba(9,9,11,.2))}
+    .hero .wrap{padding:140px 0 60px}
+    .hero-meta{gap:14px;flex-wrap:nowrap}.hero-meta div{padding-left:10px}.hero-meta b{font-size:1.3rem}.hero-meta small{font-size:.72rem;line-height:1.3;display:block}
   }
 
-  section{padding:76px 0}
-  section h2{font-size:clamp(2.2rem,6vw,3.6rem);margin:10px 0 14px}
-  section .sub{color:var(--muted);max-width:56ch;margin-bottom:34px}
+  /* marquee */
+  .marquee{border-block:1px solid var(--line);padding:20px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
+  .marquee-track{display:inline-flex;gap:48px;animation:slide 32s linear infinite;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:1.3rem;letter-spacing:.04em;color:var(--muted)}
+  .marquee-track span::after{content:"✦";margin-left:48px;color:var(--sky);font-size:.8rem;vertical-align:middle}
+  @keyframes slide{to{transform:translateX(-50%)}}
 
-  /* formula */
-  .formula{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;overflow:hidden}
-  .card .num{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:2.4rem;color:var(--orange);line-height:1}
-  .card h3{font-family:Anton,"Anton Fallback",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.5rem;margin:8px 0 6px}
-  .card p{color:var(--muted);font-size:.93rem}
-  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange)}
-  .key{margin-top:22px;padding:18px 22px;border:1px solid var(--orange);border-radius:var(--radius);background:rgba(37,99,235,.08);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
-  .key span{color:var(--orange)}
+  /* paths */
+  .paths{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
+  .path{position:relative;padding:40px 36px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;min-height:340px;display:flex;flex-direction:column;transition:border-color .3s,transform .4s var(--ease)}
+  .path:hover{border-color:var(--line2);transform:translateY(-4px)}
+  .path::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(var(--glow),transparent 65%);top:-200px;right:-160px;transition:opacity .4s;opacity:.6}
+  .path:hover::before{opacity:1}
+  .path .tag{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sky)}
+  .path h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,4vw,2.8rem);line-height:.95;margin:14px 0 12px}
+  .path p{color:var(--muted);max-width:36ch}
+  .path ul{list-style:none;margin:22px 0 30px;display:grid;gap:8px;font-size:.95rem}
+  .path li::before{content:"→";color:var(--sky);margin-right:10px}
+  .path .btn{margin-top:auto;align-self:flex-start}
+  @media(max-width:760px){.paths{grid-template-columns:1fr}.path{min-height:0;padding:32px 26px}}
 
-  /* week */
-  .band{background:linear-gradient(180deg,var(--panel),var(--bg));border-block:1px solid var(--line)}
-  .week{display:grid;gap:10px;list-style:none}
-  .day{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:16px;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-  .day .d{font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.6rem;text-align:center;background:var(--orange);color:#fff;border-radius:8px;padding:6px 0;transform:skewX(-8deg)}
-  .day.rest .d{background:#2d2d31;color:var(--muted)}
-  .day h3{font-size:1.02rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
-  .day p{color:var(--muted);font-size:.88rem}
-  .tag{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:6px;border:1px solid var(--orange);color:var(--orange);white-space:nowrap}
-  .day.rest .tag,.day.low .tag{border-color:var(--line);color:var(--muted)}
-  .note{margin-top:18px;color:var(--muted);font-size:.9rem}
-
-  /* who */
-  .who{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-  .who .card::before{background:var(--pink)}
-  .who .card h3{font-size:1.3rem}
-  .crew .role{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:2px}
-  .who.crew{grid-template-columns:1fr}
-  @media(min-width:900px){.who.crew{grid-template-columns:1fr 1fr}}
-  .crew .founder{grid-column:1/-1}
-  .crew .founder p{max-width:68ch}
-  .crew .founder,.crew .athlete{display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto auto 1fr;column-gap:22px;align-content:start}
-  .crew .photo{grid-row:1/span 3;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block}
-  @media(max-width:540px){.crew .founder{display:block}.crew .photo{margin-bottom:16px}}
-  .crew .athlete{display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto auto 1fr;column-gap:22px;align-content:start}
-  .crew .athlete .yt{grid-row:1/span 3;margin-bottom:0}
-  @media(max-width:540px){.crew .athlete{display:block}.crew .athlete .yt{margin-bottom:16px}}
-  .crew .card h3{font-size:1.6rem}
-  .crew .card p{color:var(--muted)}
-  .yt{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:10px;overflow:hidden;background:#000;cursor:pointer}
-  .yt img,.yt iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-  .yt .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--btn);display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.5);transition:transform .15s}
-  .yt:hover .play{transform:scale(1.08)}
-  .yt .play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
-  .yt:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-  .crew .yt{margin-bottom:16px}
-  @media(prefers-reduced-motion:reduce){.yt .play{transition:none}}
+  /* training */
+  .train-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+  .coach{position:sticky;top:100px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+  .coach img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+  .coach-info{position:absolute;left:0;right:0;bottom:0;padding:28px;background:linear-gradient(0deg,rgba(9,9,11,.95) 20%,transparent)}
+  .coach-info h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:2.2rem;line-height:1}
+  .coach-info p{color:var(--muted);font-size:.92rem;margin-top:6px}
+  .creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .creds span{font-size:.75rem;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(8px);border:1px solid var(--line)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 50px}
+  .skills span{padding:10px 18px;border-radius:999px;border:1px solid var(--line2);font-weight:600;font-size:.92rem;transition:all .25s}
+  .skills span:hover{border-color:var(--sky);color:var(--sky)}
+  .steps{display:grid;gap:0;margin:10px 0 50px;counter-reset:s}
+  .step{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:22px 0;border-top:1px solid var(--line)}
+  .step:last-child{border-bottom:1px solid var(--line)}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:Anton,Impact,sans-serif;font-size:1.5rem;color:var(--sky);line-height:1.2}
+  .step h4{font-size:1.08rem;font-weight:700}
+  .step p{color:var(--muted);font-size:.95rem}
+  @media(max-width:900px){.train-grid{grid-template-columns:1fr;gap:40px}.coach{position:relative;top:0;max-width:460px}}
 
   /* form */
-  .signup{position:relative;overflow:hidden}
-  .signup::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 20% 0%,rgba(37,99,235,.22),transparent 60%);z-index:-1}
-  .signup{isolation:isolate}
-  .signup .grid{display:grid;gap:38px;grid-template-columns:1fr}
-  @media(min-width:900px){.signup .grid{grid-template-columns:1fr 1.1fr;align-items:start}}
-  /* training (top of page) */
-  .tr .tr-hero{display:grid;gap:24px;align-items:end}
-  @media(min-width:900px){.tr .tr-hero{grid-template-columns:1.25fr .75fr}}
-  .tr-title{font-size:clamp(2.8rem,8vw,5.4rem);margin:12px 0 16px}
-  .tr-title em{font-style:normal;color:var(--orange)}
-  .tr-label{font-weight:800;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-  .tr-skills{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:36px}
-  @media(min-width:560px){.tr-skills{grid-template-columns:repeat(3,1fr)}}
-  .tr-skills li{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-weight:700}
-  .tr-skills li span{font-family:Anton,"Anton Fallback",Impact,sans-serif;color:var(--orange);font-size:1.05rem}
-  .tr-coach{margin-bottom:32px}
-  .tr-coach h3{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:10px}
-  .tr-coach dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
-  .tr-coach dl div:last-child{border-bottom:1px solid var(--line)}
-  .tr-coach dt{font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);padding-top:3px}
-  .tr-coach dd{font-weight:600}
-  .tr-photo img{display:block;height:min(640px,calc(100vh - 120px));width:auto;margin-left:auto}
-  .tr-form-row{margin-top:64px}
-  select{width:100%;background:#0e0e10;color:var(--text);border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;font:400 1rem Inter,"Inter Fallback",sans-serif;min-height:50px}
-  select:focus{border-color:var(--orange)}
-  select:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
-  .tr-checks{border:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
-  .tr-checks legend{font-weight:700;font-size:.85rem;letter-spacing:.04em;margin-bottom:8px;padding:0}
-  .tr-checks label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#0e0e10;font-weight:600;font-size:.92rem;letter-spacing:0;cursor:pointer}
-  .tr-checks label:has(input:checked){border-color:var(--orange);background:rgba(37,99,235,.1)}
-  .tr-checks input{width:18px;height:18px;padding:0;accent-color:var(--orange);flex:none}
-  .tr-form-title{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
-  @media(max-width:899px){
-    .tr .tr-hero{position:relative}
-    .tr-photo{position:absolute;top:0;right:-8px;z-index:-1;opacity:.9}
-    .tr-photo img{height:300px}
-    .tr-copy{position:relative}
-    .tr-guide{margin-top:16px;font-size:.92rem;font-weight:600}
-    .tr-guide a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
-    .tr-guide a:hover{color:var(--orange)}
-    .tr-guide + .tr-guide{margin-top:6px}
-    .tr-title,.tr .sub{max-width:62%}
+  .form-card{border-radius:var(--r);background:var(--card);border:1px solid var(--line);padding:34px}
+  .form-card h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:2rem;line-height:1}
+  .form-card > p{color:var(--muted);margin:8px 0 24px;font-size:.95rem}
+  form{display:grid;gap:14px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}.form-card{padding:26px 20px}}
+  label{display:grid;gap:7px;font-size:.82rem;font-weight:600;color:var(--muted)}
+  label small{font-weight:400;opacity:.7}
+  input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--text);background:rgba(0,0,0,.35);border:1px solid var(--line2);border-radius:14px;padding:13px 15px;transition:border-color .2s,box-shadow .2s}
+  textarea{min-height:96px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:0;border-color:var(--sky);box-shadow:0 0 0 4px rgba(124,196,255,.12)}
+  select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+  .hp{position:absolute;left:-9999px}
+  form .btn{width:100%;margin-top:6px}
+  .status{font-size:.9rem;min-height:1.2em}.status.ok{color:#4ade80}.status.err{color:#f87171}
+
+  /* program */
+  .program{background:var(--bg2);border-block:1px solid var(--line);overflow:hidden}
+  .program::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(rgba(59,130,246,.14),transparent 60%);left:50%;top:-300px;transform:translateX(-50%);pointer-events:none}
+  .program .wrap{position:relative}
+  .center{text-align:center}.center .sub{margin-inline:auto}.center .label{justify-content:center}
+  .formula{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:60px 0 18px}
+  .q{padding:26px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .3s}
+  .q:hover{transform:translateY(-6px);border-color:var(--sky)}
+  .q b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:.95rem;color:var(--sky)}
+  .q h4{font-size:1.1rem;margin:22px 0 6px}
+  .q p{color:var(--muted);font-size:.88rem;line-height:1.5}
+  @media(max-width:900px){.formula{grid-template-columns:1fr 1fr}.formula .q:last-child{grid-column:1/-1}}
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:50px 0 48px}
+  .day{border-radius:16px;padding:18px 14px;border:1px solid var(--line);background:rgba(255,255,255,.02);text-align:left}
+  .day small{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .day h5{font-size:.88rem;margin-top:30px;line-height:1.3}
+  .day i{display:block;height:3px;border-radius:2px;margin-top:12px;background:var(--sky)}
+  .day.low i{background:rgba(124,196,255,.4)}.day.rest i{background:var(--line2)}
+  .day.rest{opacity:.6}
+  @media(max-width:900px){.week{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:520px){.week{grid-template-columns:1fr 1fr}}
+
+  /* testimonials + placeholders */
+  .ph{outline:1.5px dashed rgba(250,204,21,.6);outline-offset:4px}
+  .ph-note{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#facc15;margin-bottom:12px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+  .quote{padding:30px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+  .quote p{font-size:1.1rem;line-height:1.5}
+  .quote footer{margin-top:auto;font-size:.88rem;color:var(--muted)}
+  .quote footer b{color:var(--text);display:block}
+  @media(max-width:900px){.quotes{grid-template-columns:1fr}}
+
+  /* text-message testimonials */
+  .chats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px;align-items:start}
+  @media(max-width:900px){.chats{grid-template-columns:minmax(0,1fr);max-width:440px}}
+  .chat{padding:22px 20px 16px;border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid var(--line)}
+  .chat header{display:flex;align-items:center;gap:12px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+  .chat header i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;background:linear-gradient(160deg,#9aa3b2,#5d6573);color:#fff}
+  .chat header b{display:block;font-size:.95rem;line-height:1.2}
+  .chat header small{color:var(--muted);font-size:.78rem}
+  .thread{display:grid;gap:6px;justify-items:start;align-content:end;min-height:120px}
+  .bub{position:relative;max-width:88%;padding:10px 14px;border-radius:20px;background:#26262b;font-size:1rem;line-height:1.4;color:var(--text)}
+  .bub.last{border-bottom-left-radius:6px;margin-top:4px}
+  .tap{position:absolute;top:-16px;right:-12px;width:32px;height:32px;border-radius:50%;background:#2f2f35;border:3px solid var(--bg2);display:grid;place-items:center}
+  .tap svg{width:15px;height:15px;fill:#ff375f}
+  .chat figcaption{text-align:right;font-size:.7rem;color:var(--muted);margin-top:10px;opacity:.7}
+  .typing{display:inline-flex;gap:4px;padding:12px 14px;border-radius:20px;background:#26262b}
+  .typing span{width:7px;height:7px;border-radius:50%;background:#8e8e93}
+  /* animation: typing dots, then the bubble pops in, then the heart lands */
+  .chat .typing{display:none}
+  .chat.rv .typing{display:inline-flex;height:0;padding-block:0;opacity:0;overflow:hidden}
+  .chat.rv .bub{opacity:0;transform:scale(.4) translateY(10px);transform-origin:0 100%}
+  .chat.rv .tap{opacity:0;transform:scale(0)}
+  .chat.rv.in .typing{animation:typing 1.1s var(--ease) calc(var(--o) + var(--t) + .3s) both}
+  .chat.rv.in .typing span{animation:dot 1s ease-in-out infinite}
+  .chat.rv.in .typing span:nth-child(2){animation-delay:.15s}.chat.rv.in .typing span:nth-child(3){animation-delay:.3s}
+  .chat.rv.in .bub{animation:pop .55s cubic-bezier(.3,1.6,.5,1) calc(var(--o) + var(--t) + 1.35s) forwards}
+  .chat.rv.in .tap{animation:heart .7s cubic-bezier(.3,1.8,.4,1) calc(var(--o) + var(--t) + 2.3s) forwards}
+  .chat.rv.in .tap svg{animation:beat .5s ease-out calc(var(--o) + var(--t) + 2.9s)}
+  .chat figcaption{opacity:0}
+  .chat.rv.in figcaption{animation:fadein .4s calc(var(--o) + 3s) forwards}
+  @keyframes typing{0%{height:31px;padding-block:12px;opacity:0}15%,85%{height:31px;padding-block:12px;opacity:1}100%{height:0;padding-block:0;opacity:0}}
+  @keyframes dot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+  @keyframes pop{to{opacity:1;transform:none}}
+  @keyframes heart{0%{opacity:0;transform:scale(0) rotate(-25deg)}100%{opacity:1;transform:none}}
+  @keyframes beat{40%{transform:scale(1.35)}}
+  @media(prefers-reduced-motion:reduce){.chat.rv .bub,.chat.rv .tap,.chat figcaption{opacity:1;transform:none;animation:none}.chat .typing,.chat.rv .typing{display:none}}
+  /* blog */
+  .posts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:56px}
+  .post{display:flex;flex-direction:column;gap:12px;padding:30px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);transition:border-color .3s,transform .4s var(--ease)}
+  .post:hover{border-color:var(--sky);transform:translateY(-4px)}
+  .post small{color:var(--sky);font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+  .post h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.7rem;line-height:1}
+  .post p{color:var(--muted);font-size:.95rem}
+  .post .more{margin-top:auto;font-weight:600;font-size:.9rem}
+  @media(max-width:760px){.posts{grid-template-columns:1fr}}
+  .head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+
+  /* faq */
+  .faq{max-width:820px;margin:56px auto 0}
+  details{border-top:1px solid var(--line)}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{list-style:none;cursor:pointer;padding:26px 0;font-size:1.15rem;font-weight:600;display:flex;justify-content:space-between;gap:20px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--sky);transition:transform .3s var(--ease)}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);padding:0 0 26px;max-width:66ch}
+
+  /* final */
+  .final{text-align:center;padding:160px 0;overflow:hidden}
+  .final h2{font-size:clamp(3.5rem,11vw,8.5rem)}
+  .final::before{content:"";position:absolute;width:800px;height:800px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(rgba(124,196,255,.16),transparent 60%);pointer-events:none}
+  .final .hero-cta{justify-content:center}
+
+  footer.site{border-top:1px solid var(--line);padding:56px 0 110px}
+  .foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+  .foot nav{display:flex;gap:26px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}
+  .foot nav a:hover{color:var(--text)}
+  .fine{color:var(--muted);font-size:.78rem;margin-top:34px;max-width:80ch;opacity:.8}
+
+  /* sticky mobile CTA */
+  .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(15,15,18,.75);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line2);transform:translateY(130%);transition:transform .4s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;height:46px;padding:0 10px;font-size:.88rem}
+  @media(max-width:760px){.mbar{display:flex}}
+
+  /* reveal on scroll */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  .hero .rv{transition-duration:1.1s}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+  /* ===== animations ===== */
+  .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:200;background:linear-gradient(90deg,var(--blue),var(--sky));transform-origin:left;transform:scaleX(0)}
+  /* logo ball bounces in, and again on hover */
+  .logo i{animation:drop 1.1s var(--ease) both .2s}
+  .logo:hover i{animation:hop .6s var(--ease)}
+  @keyframes drop{0%{transform:translateY(-60px);opacity:0}45%{transform:translateY(0);opacity:1}62%{transform:translateY(-14px)}78%{transform:translateY(0)}88%{transform:translateY(-4px)}100%{transform:none}}
+  @keyframes hop{30%{transform:translateY(-10px) rotate(-20deg)}60%{transform:translateY(0) rotate(0)}80%{transform:translateY(-3px)}}
+  /* hero photo: slow zoom in, then parallax on scroll */
+  .hero-img img{animation:zoom 2.6s var(--ease) both;will-change:transform}
+  @keyframes zoom{from{transform:scale(1.18);filter:blur(6px) saturate(.9)}to{transform:scale(1);filter:blur(0) saturate(.9)}}
+  /* headline lines slide up out of a mask */
+  .ln{display:block;overflow:hidden;padding-bottom:.04em}
+  .ln > span{display:block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+  .ln:nth-child(1) > span{animation-delay:.35s}.ln:nth-child(2) > span{animation-delay:.5s}
+  @keyframes up{to{transform:none}}
+  /* outlined "your game." fills with blue, left to right */
+  .hero h1 .out{background:linear-gradient(90deg,var(--sky) 50%,transparent 50%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1.5px var(--text);animation:up 1.1s var(--ease) .5s forwards,fill 1.4s var(--ease) 1.5s forwards}
+  @keyframes fill{to{background-position:0 0;-webkit-text-stroke-color:var(--sky)}}
+  /* scroll hint */
+  .scroll-hint{position:absolute;left:50%;bottom:22px;z-index:2;width:24px;height:38px;margin-left:-12px;border:1.5px solid var(--line2);border-radius:14px;opacity:0;animation:fadein 1s 2.4s forwards}
+  .scroll-hint::after{content:"";position:absolute;left:50%;top:7px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--sky);animation:ball 1.6s var(--ease) infinite}
+  @keyframes ball{0%{transform:translateY(0);opacity:1}70%{transform:translateY(16px);opacity:0}100%{opacity:0}}
+  @keyframes fadein{to{opacity:1}}
+  /* section headings wipe up */
+  h2.display.rv{clip-path:inset(0 0 100% 0);transform:translateY(40px);opacity:1;transition:clip-path 1.1s var(--ease),transform 1.1s var(--ease)}
+  h2.display.rv.in{clip-path:inset(-10% -5% -15% -5%);transform:none}
+  /* glow that follows the mouse on cards */
+  .glow{position:relative;overflow:hidden}
+  .glow::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(124,196,255,.14),transparent 45%)}
+  .glow.lit::after{opacity:1}
+  @media(hover:hover){.glow:hover::after{opacity:1}}
+  /* touch screens: buttons squish when tapped */
+  @media(hover:none){.btn:active{transform:scale(.95)}.glow::after{transition:opacity .6s}}
+  .q{transform-style:preserve-3d;will-change:transform}
+  /* steps: lines draw across */
+  .step{border-top:0;position:relative}
+  .step::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--line2);transform:scaleX(0);transform-origin:left;transition:transform 1.2s var(--ease)}
+  .steps.in .step::after{transform:scaleX(1)}
+  .steps.in .step:nth-child(2)::after{transition-delay:.15s}.steps.in .step:nth-child(3)::after{transition-delay:.3s}
+  /* weekly bars fill one day at a time */
+  .day i{transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+  .week.in .day i{transform:scaleX(1)}
+  .week.in .day:nth-child(1) i{transition-delay:0.12s}.week.in .day:nth-child(2) i{transition-delay:0.24s}.week.in .day:nth-child(3) i{transition-delay:0.36s}.week.in .day:nth-child(4) i{transition-delay:0.48s}.week.in .day:nth-child(5) i{transition-delay:0.60s}.week.in .day:nth-child(6) i{transition-delay:0.72s}.week.in .day:nth-child(7) i{transition-delay:0.84s}
+  .results{overflow:hidden}.results .wrap{position:relative}
+  /* giant moving word behind the results */
+  .bigword{position:absolute;top:50%;left:0;white-space:nowrap;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(9rem,26vw,22rem);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.06);pointer-events:none;will-change:transform;transform:translateY(-50%)}
+  /* skill pills pop in one after another */
+  .skills.rv span{opacity:0;transform:translateY(12px) scale(.94);transition:opacity .5s var(--ease),transform .5s var(--ease),border-color .25s,color .25s}
+  .skills.rv.in span{opacity:1;transform:none}
+  .skills.in span:nth-child(1){transition-delay:0.17s}.skills.in span:nth-child(2){transition-delay:0.24s}.skills.in span:nth-child(3){transition-delay:0.31s}.skills.in span:nth-child(4){transition-delay:0.38s}.skills.in span:nth-child(5){transition-delay:0.45s}.skills.in span:nth-child(6){transition-delay:0.52s}
+  /* final heading: slow breathing glow */
+  .final::before{animation:breathe 6s ease-in-out infinite}
+  @keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.15);opacity:.7}}
+  .btn{will-change:transform}
+  @media(prefers-reduced-motion:reduce){
+    .rv,h2.display.rv,.skills.rv span{opacity:1;transform:none;clip-path:none;transition:none}
+    .ln > span,.logo i,.hero-img img{animation:none;transform:none}
+    .hero h1 .out{animation:none;transform:none;background-position:0 0}
+    .marquee-track,.final::before,.scroll-hint::after,.clip::before{animation:none}
+    .step::after,.day i{transform:none}
+    html{scroll-behavior:auto}
   }
-  @media(max-width:520px){.tr-coach dl div{grid-template-columns:1fr;gap:2px}}  .perks{list-style:none;margin-top:20px;display:grid;gap:10px}
-  .perks li{padding-left:28px;position:relative;font-weight:600}
-  .perks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;border:3px solid var(--orange)}
-  form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:16px}
-  .row{display:grid;gap:16px;grid-template-columns:1fr}
-  @media(min-width:520px){.row{grid-template-columns:1fr 1fr}}
-  label{display:grid;gap:6px;font-weight:700;font-size:.85rem;letter-spacing:.04em}
-  label small{color:var(--muted);font-weight:400}
-  input,textarea{width:100%;background:#0e0e10;color:var(--text);border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;font:400 1rem Inter,"Inter Fallback",sans-serif}
-  input::placeholder,textarea::placeholder{color:#5c5c63}
-  input:focus,textarea:focus{border-color:var(--orange)}
-  textarea{min-height:110px;resize:vertical}
-  .hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
-  .fine{color:var(--muted);font-size:.8rem}
-  .status{min-height:1.4em;font-weight:700;font-size:.95rem}
-  .status.ok{color:#4ade80}
-  .status.err{color:#fb7185}
-  .btn[disabled]{opacity:.6;cursor:wait;transform:none}
-
-  /* footer */
-  footer{border-top:1px solid var(--line);padding:42px 0 54px;text-align:center}
-  .socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:18px 0 26px}
-  .socials a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);text-decoration:none;font-weight:700;transition:border-color .15s,transform .15s}
-  .socials a:hover{border-color:var(--orange);transform:translateY(-2px)}
-  .socials svg{width:20px;height:20px;fill:currentColor}
-  footer p{color:var(--muted);font-size:.8rem;max-width:70ch;margin:8px auto 0}
-
-  @media(max-width:560px){
-    .day{grid-template-columns:62px 1fr}
-    .day .tag{grid-column:2;justify-self:start}
-    section{padding:58px 0}
-    .hero{padding:12px 0 56px}
-  }
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.socials a{transition:none}}
-
-  /* ===== Stan-store look: orange-to-pink gradient accents, slanted tags, softer cards ===== */
-  :root{--a1:#2563eb;--a2:#60a5fa;--grad:linear-gradient(90deg,#3b82f6,#60a5fa);--ink:#ffffff}
-  .grad,.hero h1 em,.tr-title em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero h1 em{display:inline-block;padding-right:.12em;text-shadow:none}
-  /* section labels become slanted gradient tags */
-  .eyebrow{display:inline-block;transform:skewX(-8deg);background:var(--grad);color:var(--ink);padding:6px 12px;border-radius:4px;font-size:.72rem;letter-spacing:.16em}
-  /* buttons */
-  .btn{background:var(--grad);color:var(--ink);border-radius:999px;box-shadow:0 10px 34px -12px rgba(37,99,235,.7)}
-  .btn:hover{background:var(--grad);filter:brightness(1.08)}
-  .btn.ghost{box-shadow:none;border-radius:999px}
-  .btn.ghost:hover{border-color:var(--a1);filter:none}
-  .trainbar{background:var(--grad);color:var(--ink)}
-  .trainbar:hover{color:var(--ink)}
-  /* header logo */
-  .logo{display:inline-flex;align-items:center;gap:10px}
-  .logo .bm{flex:none}
-  .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .navlink{color:var(--muted)}.navlink:hover{color:var(--text)}
-  /* cards: no side stripe, gradient numbers, soft hover */
-  .card{border-radius:18px;padding:24px 22px;transition:border-color .2s,transform .2s}
-  .card::before{display:none}
-  .card:hover{border-color:#3a3a40}
-  .card .num{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:2.8rem}
-  .who .card h3{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
-  .key{border:1px solid var(--line);background:linear-gradient(90deg,rgba(37,99,235,.12),rgba(96,165,250,.08));border-radius:18px}
-  .key span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  /* training */
-  .tr-skills li{border-radius:14px}
-  .tr-skills li span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .tr-coach{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 24px 8px}
-  .tr-coach dl div:last-child{border-bottom:0}
-  .tr-coach dt{color:var(--a2)}
-  .tr::after{content:"";position:absolute;right:-200px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(96,165,250,.16),transparent 65%);z-index:-1;pointer-events:none}
-  .tr-checks label:has(input:checked){border-color:var(--a1)}
-  /* week */
-  .day{border-radius:14px}
-  .day .d{background:var(--grad);color:var(--ink)}
-  .day.low .d{background:#2d2d31;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--a2)}
-  .day.rest .d{background:#222226;color:var(--muted);box-shadow:none}
-  .tag{border-radius:999px;border-color:transparent;background:rgba(37,99,235,.14);color:var(--a1)}
-  .day.low .tag{background:rgba(96,165,250,.12);color:var(--a2);border-color:transparent}
-  .day.rest .tag{background:#222226;border-color:transparent}
-  /* forms */
-  form{border-radius:22px;padding:28px}
-  input,textarea,select{border-radius:12px;background:var(--bg)}
-  input:focus,textarea:focus,select:focus{border-color:var(--a1)}
-  .perks li::before{border:0;background:var(--grad);width:12px;height:12px;top:.5em}
-  /* footer */
-  footer{position:relative;overflow:hidden;background:#080809}
-  footer .logo{justify-content:center}
-  .socials a:hover{border-color:var(--a1)}
-  .eyebrow,.toc-title,.author-label,.btn,.btn:hover,.trainbar,.day .d{background:var(--a1)}
-  .btn:hover{background:#1d4ed8;filter:none}
-  .day.low .d{background:#2d2d31;color:var(--text)}
-  .day.rest .d{background:#222226;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -293,386 +327,259 @@ w.addEventListener('load',function(){setTimeout(load,4000)});})(window,document,
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WWXHVGGR" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<a class="trainbar" href="#training">Train with Bounce Method &rarr;</a>
-<header class="bar">
+<div class="progress" id="progress"></div>
+<header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top"><svg class="bm" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmA)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmA)">BM</text></svg>Bounce <span>Method</span></a>
-    <nav class="topnav" aria-label="Main">
-      <a class="navlink" href="/blog/">Blog</a>
-      <a class="btn small" href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a>
+    <a class="logo" href="#top"><i>BM</i>Bounce Method</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#training">Training</a>
+      <a href="#parents">For parents</a>
+      <a href="/blog/">Blog</a>
     </nav>
+    <a class="btn btn-main" href="#book">Book training</a>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- TRAINING -->
-  <section class="signup tr" id="training">
-    <div class="wrap">
-      <div class="tr-hero">
-        <div class="tr-copy">
-          <p class="eyebrow">In-person training</p>
-          <h2 class="display tr-title">Train with Bounce <em>Method.</em></h2>
-          <p class="sub">Want to train in person? Request a spot below and we'll reach out.</p>
-
-          <p class="tr-label">What we work on</p>
-          <ol class="tr-skills">
-            <li><span>01</span>Finishing</li>
-            <li><span>02</span>Footwork</li>
-            <li><span>03</span>Ball handling</li>
-            <li><span>04</span>Shooting</li>
-            <li><span>05</span>Basketball IQ</li>
-            <li><span>06</span>Confidence</li>
-          </ol>
-
-          <div class="tr-coach">
-            <p class="tr-label">Your coach</p>
-            <h3 class="display">Tyler Murray</h3>
-            <dl>
-              <div><dt>Plays</dt><dd>Newsome High School varsity, class of 2027</dd></div>
-              <div><dt>Honors</dt><dd>Varsity starter, Coaches Award recipient</dd></div>
-              <div><dt>Coaching</dt><dd>50+ hours training younger players</dd></div>
-              <div><dt>Founder</dt><dd>Bounce Method</dd></div>
-            </dl>
-          </div>
-
-          <a class="btn" href="#training-form">Request a spot</a>
-          <p class="tr-guide"><a href="/blog/how-to-find-an-aau-basketball-team-in-tampa/">Parents: how to find an AAU team in Tampa &rarr;</a></p>
-          <p class="tr-guide"><a href="/blog/how-to-prepare-for-high-school-basketball-tryouts-in-tampa/">Parents: how to prepare for high school tryouts in Tampa &rarr;</a></p>
-        </div>
-        <figure class="tr-photo">
-          <img src="/images/tyler-murray-cutout.webp" width="326" height="808" fetchpriority="high" alt="Tyler Murray holding a basketball">
-        </figure>
-      </div>
-
-      <div class="grid tr-form-row">
-        <div>
-          <h3 class="display tr-form-title">Request a spot</h3>
-          <p class="sub" style="margin-bottom:0">Tell us a bit about your player. Tyler will get back to you to set up the first session.</p>
-        </div>
-      <form id="training-form" action="/api/lead" method="post" novalidate>
-        <input type="hidden" name="form_type" value="training">
-        <div class="row">
-          <label for="t_parent"><span>Your name <small>(parent or guardian)</small></span>
-            <input id="t_parent" name="parent_name" type="text" autocomplete="name" maxlength="60" required>
-          </label>
-          <label for="t_player">Player's name
-            <input id="t_player" name="player_name" type="text" autocomplete="off" maxlength="60" required>
-          </label>
-        </div>
-        <div class="row">
-          <label for="t_age">Player's age or grade
-            <input id="t_age" name="player_age" type="text" maxlength="20" placeholder="e.g. 12 or 7th grade" required>
-          </label>
-          <label for="t_level">Experience level
-            <select id="t_level" name="level" required>
-              <option value="">Choose one</option>
-              <option>Just starting</option>
-              <option>Rec league</option>
-              <option>School team</option>
-              <option>AAU / travel</option>
-            </select>
-          </label>
-        </div>
-        <div class="row">
-          <label for="t_phone">Phone
-            <input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
-          </label>
-          <label for="t_email">Email address
-            <input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required>
-          </label>
-        </div>
-        <label for="t_message"><span>Message <small>(optional)</small></span>
-          <textarea id="t_message" name="message" maxlength="600" placeholder="Anything else Tyler should know?"></textarea>
-        </label>
-
-        <!-- Honeypot: real people never see or fill this. Bots usually do. -->
-        <div class="hp" aria-hidden="true">
-          <label for="t_website">Leave this field empty
-            <input id="t_website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </label>
-        </div>
-
-        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
-
-        <button class="btn" type="submit" id="t-submit-btn">Send it</button>
-        <p class="status" id="t-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-    </div>
-  </section>
-
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap hero-grid">
+    <div class="hero-img"><img src="/images/tyler-murray.jpg" alt="Tyler Murray with the ball during a varsity game" fetchpriority="high"></div>
+    <div class="wrap">
+      <p class="label rv">FishHawk · Lithia · Tampa</p>
+      <h1 class="display"><span class="ln"><span>Level up</span></span><span class="ln"><span class="out">your game.</span></span></h1>
+      <p class="sub rv d2">One-on-one basketball skills training in FishHawk, Lithia and the Tampa area, coached by a varsity player who's still on the court.</p>
+      <div class="hero-cta rv d3">
+        <a class="btn btn-main" href="#book">Train in person <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#training">How it works</a>
+      </div>
+      <div class="hero-meta rv d4">
+        <div><b>Varsity</b><small>Starter at Newsome HS</small></div>
+        <div><b data-count="85" data-suffix="+">85+</b><small>Hours coaching players</small></div>
+
+      </div>
+    </div>
+    <span class="scroll-hint" aria-hidden="true"></span>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Finishing</span><span>Footwork</span><span>Ball handling</span><span>Shooting</span><span>Basketball IQ</span><span>Confidence</span><span>Tampa · FishHawk · Lithia</span>
+      <span>Finishing</span><span>Footwork</span><span>Ball handling</span><span>Shooting</span><span>Basketball IQ</span><span>Confidence</span><span>Tampa · FishHawk · Lithia</span>
+    </div>
+  </div>
+
+  <!-- TRAINING -->
+  <section id="training">
+    <div class="wrap train-grid">
       <div>
-      <p class="eyebrow">Basketball vertical jump program</p>
-      <h1 class="display">Jump <em>higher.</em></h1>
-      <p class="lead">Build strength. Develop explosiveness. Get the bounce that gets you above the rim.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
-        <a class="btn ghost" href="#how-it-works">See how it works</a>
-      </div>
-      <ul class="chips" aria-label="Program highlights">
-        <li><b>4</b> training days</li>
-        <li><b>1</b> recovery day</li>
-        <li><b>2</b> rest days</li>
-      </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- FORMULA -->
-  <section id="how-it-works">
-    <div class="wrap">
-      <p class="eyebrow">The Bounce Formula</p>
-      <h2 class="display">Five things. One bigger vert.</h2>
-      <p class="sub">A big jump takes more than strong legs. Bounce Method trains all five qualities that decide how high you go.</p>
-      <div class="formula">
-        <article class="card"><div class="num">01</div><h3>Strength</h3><p>Build the force you push into the floor.</p></article>
-        <article class="card"><div class="num">02</div><h3>Power</h3><p>Turn that strength into fast, explosive jumps.</p></article>
-        <article class="card"><div class="num">03</div><h3>Elasticity</h3><p>Train your tendons to spring like a pogo stick.</p></article>
-        <article class="card"><div class="num">04</div><h3>Speed</h3><p>Get quicker into your takeoff.</p></article>
-        <article class="card"><div class="num">05</div><h3>Jump mechanics</h3><p>Clean approach, arm swing and takeoff.</p></article>
-      </div>
-      <p class="key"><span>The key:</span> train all five together.</p>
-    </div>
-  </section>
-
-  <!-- WEEK -->
-  <section class="band" id="the-week">
-    <div class="wrap">
-      <p class="eyebrow">Your week</p>
-      <h2 class="display">Every day has a purpose.</h2>
-      <p class="sub">A simple weekly plan you can repeat, built around your practices and games.</p>
-      <ol class="week">
-        <li class="day"><div class="d">Mon</div><div><h3>Force Day</h3><p>Lower body strength.</p></div><span class="tag">High intensity</span></li>
-        <li class="day low"><div class="d">Tue</div><div><h3>Tendon, Ankle + Balance</h3><p>Stay springy and durable.</p></div><span class="tag">Lower intensity</span></li>
-        <li class="day"><div class="d">Wed</div><div><h3>Elasticity + Speed</h3><p>Quick, reactive jumps and acceleration.</p></div><span class="tag">High intensity</span></li>
-        <li class="day rest"><div class="d">Thu</div><div><h3>Rest</h3><p>Recover and grow.</p></div><span class="tag">Recovery</span></li>
-        <li class="day"><div class="d">Fri</div><div><h3>Power + Max Jump</h3><p>Go all out and test your vert.</p></div><span class="tag">High intensity</span></li>
-        <li class="day low"><div class="d">Sat</div><div><h3>Durability Reset</h3><p>Light mobility and stability work.</p></div><span class="tag">Lower intensity</span></li>
-        <li class="day rest"><div class="d">Sun</div><div><h3>Rest</h3><p>Get ready for the next week.</p></div><span class="tag">Recovery</span></li>
-      </ol>
-      <p class="note">Playing a lot that week? Dial down the volume and keep the quality high.</p>
-    </div>
-  </section>
-
-  <!-- WHO -->
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">Who it's for</p>
-      <h2 class="display">Built for hoopers who want more.</h2>
-      <div class="who">
-        <article class="card"><h3>Athletes</h3><p>Middle school, high school, AAU and college players.</p></article>
-        <article class="card"><h3>Want to dunk</h3><p>Or just get up higher for rebounds, blocks and finishes.</p></article>
-        <article class="card"><h3>All levels</h3><p>Pick easier variations if you're new to training, and get coaching when you need it.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- FORM -->
-  <section class="signup" id="get-the-program">
-    <div class="wrap grid">
-      <div>
-        <p class="eyebrow">Out now</p>
-        <h2 class="display">Ready to jump higher?</h2>
-        <p class="sub">The Bounce Method program is out now. Get instant access and start training this week.</p>
-        <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
-        <p class="sub" style="margin:32px 0 0"><b style="color:var(--text)">Questions?</b> Not sure if it's right for you? Send us your age, your goals or any questions, and we'll get back to you.</p>
-        <ul class="perks">
-          <li>Which level to start at</li>
-          <li>Training around your season</li>
-          <li>Anything else about the program</li>
-        </ul>
-      </div>
-
-      <form id="lead-form" action="/api/lead" method="post" novalidate>
-        <div class="row">
-          <label for="first_name">First name
-            <input id="first_name" name="first_name" type="text" autocomplete="given-name" maxlength="60" required>
-          </label>
-          <label for="last_name">Last name
-            <input id="last_name" name="last_name" type="text" autocomplete="family-name" maxlength="60" required>
-          </label>
-        </div>
-        <label for="email">Email address
-          <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
-        </label>
-        <label for="phone">Phone
-          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required>
-        </label>
-        <label for="message">Message <small>(optional)</small>
-          <textarea id="message" name="message" maxlength="1000" placeholder="Tell us your goals, your age, or any questions."></textarea>
-        </label>
-
-        <!-- Honeypot: real people never see or fill this. Bots usually do. -->
-        <div class="hp" aria-hidden="true">
-          <label for="website">Leave this field empty
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </label>
+        <p class="label rv">In-person skills training</p>
+        <h2 class="display rv d1">Real reps.<br><span class="sky">Real results.</span></h2>
+        <p class="sub rv d2">Training with someone who's playing varsity right now, so what your player learns is what actually works in a game.</p>
+        <div class="skills rv d3"><span>Finishing</span><span>Footwork</span><span>Ball handling</span><span>Shooting</span><span>Basketball IQ</span><span>Confidence</span></div>
+        <div class="steps rv">
+          <div class="step"><div><h4>Request a spot</h4><p>Tell us about your player in the form below. It takes a minute.</p></div></div>
+          <div class="step"><div><h4>We talk</h4><p>Tyler reaches out to learn your player's goals and set up a time.</p></div></div>
+          <div class="step"><div><h4>First session</h4><p>Your player gets to work on the skills that'll make the biggest difference.</p></div></div>
         </div>
 
-        <!-- Captcha (Cloudflare Turnstile). The site key is public; the secret lives in Cloudflare. -->
-        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
+        <div class="form-card glow rv" id="book">
+          <h3>Request a spot</h3>
+          <p>Tell us a bit about your player. Tyler will get back to you to set up the first session.</p>
+          <form id="training-form" action="/api/lead" method="post" novalidate>
+            <input type="hidden" name="form_type" value="training">
+            <div class="row">
+              <label for="t_parent"><span>Your name <small>(parent or guardian)</small></span><input id="t_parent" name="parent_name" type="text" autocomplete="name" maxlength="60" required></label>
+              <label for="t_player">Player's name<input id="t_player" name="player_name" type="text" autocomplete="off" maxlength="60" required></label>
+            </div>
+            <div class="row">
+              <label for="t_age">Player's age or grade<input id="t_age" name="player_age" type="text" maxlength="20" placeholder="e.g. 12 or 7th grade" required></label>
+              <label for="t_level">Experience level
+                <select id="t_level" name="level" required><option value="">Choose one</option><option>Just starting</option><option>Rec league</option><option>School team</option><option>AAU / travel</option></select>
+              </label>
+            </div>
+            <div class="row">
+              <label for="t_phone">Phone<input id="t_phone" name="phone" type="tel" autocomplete="tel" maxlength="30" inputmode="tel" required></label>
+              <label for="t_email">Email<input id="t_email" name="email" type="email" autocomplete="email" maxlength="120" required></label>
+            </div>
+            <label for="t_message"><span>Message <small>(optional)</small></span><textarea id="t_message" name="message" maxlength="600" placeholder="Anything else Tyler should know?"></textarea></label>
+            <div class="hp" aria-hidden="true"><label for="t_website">Leave this field empty<input id="t_website" name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAGJpvijtwD-wHPLd" data-theme="dark"></div>
+            <button class="btn btn-main" type="submit" id="t-submit-btn">Send it <span class="arr">→</span></button>
+            <p class="status" id="t-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
 
-        <p class="fine">Under 18? Please have a parent or guardian fill this out. We only use your info to contact you about Bounce Method.</p>
-        <button class="btn" type="submit" id="submit-btn">Send my question</button>
-        <p class="status" id="status" role="status" aria-live="polite"></p>
-      </form>
+      <figure class="coach rv d2">
+        <img src="/images/tyler-murray.jpg" alt="Tyler Murray, Bounce Method coach">
+        <figcaption class="coach-info">
+          <h3>Tyler Murray</h3>
+          <p>Founder of Bounce Method · Newsome High School varsity, class of 2027</p>
+          <div class="creds"><span>Varsity starter</span><span>Coaches Award</span><span>85+ hours coaching</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PARENTS / BLOG -->
+  <section id="parents">
+    <div class="wrap">
+      <div class="head-row">
+        <div><p class="label rv">For parents</p><h2 class="display rv d1">The <span class="sky">playbook.</span></h2></div>
+        <a class="btn btn-ghost rv" href="/blog/">All guides <span class="arr">→</span></a>
+      </div>
+      <div class="posts">
+        <a class="post glow rv" href="/blog/how-to-prepare-for-high-school-basketball-tryouts-in-tampa/"><small>High school tryouts</small><h3>How to prepare for high school tryouts in Tampa</h3><p>Dates, paperwork, grades and a month-by-month plan to make the team.</p><span class="more">Read the guide →</span></a>
+        <a class="post glow rv d1" href="/blog/how-to-find-an-aau-basketball-team-in-tampa/"><small>AAU basketball</small><h3>How to find an AAU team in Tampa</h3><p>When tryouts happen, what it costs and 10 questions to ask a club.</p><span class="more">Read the guide →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <p class="label rv" style="justify-content:center">Your move</p>
+      <h2 class="display rv d1">Ready to <span class="sky">level up?</span></h2>
+      <div class="hero-cta rv d2">
+        <a class="btn btn-main" href="#book">Book training <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#training">How it works</a>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer class="site">
   <div class="wrap">
-    <div class="logo" style="font-size:1.8rem"><svg class="bm" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bmB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#0b0b0c" stroke="url(#bmB)" stroke-width="5"/><text x="50" y="64" text-anchor="middle" font-family="Anton,'Anton Fallback',Impact,sans-serif" font-size="40" fill="url(#bmB)">BM</text></svg>Bounce <span>Method</span></div>
-    <p style="margin-top:6px">Follow the journey</p>
-    <p class="footlinks"><a href="/blog/">Blog</a> · <a href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a></p>
-    <nav class="socials" aria-label="Social media">
-      <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener" aria-label="Bounce Method on TikTok">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-        TikTok <span style="color:var(--muted);font-weight:400">@bounce.method</span>
-      </a>
-      <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener" aria-label="Bounce Method on Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
-        Instagram <span style="color:var(--muted);font-weight:400">@bounce.method</span>
-      </a>
-      <!-- X / Twitter: remove the word "hidden" and put your handle in the link once you have it -->
-      <a hidden href="https://x.com/YOUR_X_HANDLE" target="_blank" rel="noopener" aria-label="Bounce Method on X">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.3h3.3l-7.2 8.2 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.3H8l4.7 6.2zm-1.2 17.4h1.8L7.1 4.2H5.1z"/></svg>
-        X
-      </a>
-    </nav>
-    <p>Results vary from athlete to athlete and depend on training experience, consistency, recovery and nutrition. Stop any exercise that causes sharp or lasting pain and check with a qualified coach or healthcare professional.</p>
-    <p>&copy; <span id="yr">2026</span> Bounce Method. All rights reserved.</p>
+    <div class="foot">
+      <a class="logo" href="#top"><i>BM</i>Bounce Method</a>
+      <nav aria-label="Footer">
+        <a href="#training">Training</a><a href="#parents">For parents</a><a href="/blog/">Blog</a>
+        <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="fine">Results vary from athlete to athlete and depend on training experience, consistency, recovery and nutrition. Stop any exercise that causes sharp or lasting pain and check with a qualified coach or healthcare professional. © 2026 Bounce Method.</p>
   </div>
 </footer>
 
+<div class="mbar" id="mbar">
+  <a class="btn btn-main" href="#book">Book training</a>
+</div>
+
 <script>
-(function () {
-  document.getElementById('yr').textContent = new Date().getFullYear();
+// Reveal sections as they scroll into view
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+  // Phone button bar shows after the hero, hides at the form
+  var bar=document.getElementById('mbar'),book=document.getElementById('book');
+  function upd(){var y=window.scrollY,r=book.getBoundingClientRect();bar.classList.toggle('show',y>window.innerHeight*.7&&!(r.top<window.innerHeight&&r.bottom>0));}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
 
-  var form = document.getElementById('lead-form');
-  var btn = document.getElementById('submit-btn');
-  var statusEl = document.getElementById('status');
+// ===== animations =====
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine=matchMedia('(pointer: fine)').matches;
 
-  // Load the Turnstile captcha only when the visitor gets near the form,
-  // instead of on every page load. It renders into .cf-turnstile by itself.
-  var turnstileLoaded = false;
-  function loadTurnstile() {
-    if (turnstileLoaded) return;
-    turnstileLoaded = true;
-    var s = document.createElement('script');
-    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-    s.async = true;
-    document.head.appendChild(s);
+  // count-up numbers
+  var cio=new IntersectionObserver(function(en){en.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,to=+el.dataset.count,suf=el.dataset.suffix||'',t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v+suf;if(p<1)requestAnimationFrame(step);}
+    setTimeout(function(){requestAnimationFrame(step)},900);
+  })});
+  document.querySelectorAll('[data-count]').forEach(function(el){el.textContent='0'+(el.dataset.suffix||'');cio.observe(el)});
+
+  // scroll-driven effects: progress bar, hero parallax, giant word, marquee speed
+  var bar=document.getElementById('progress'),img=document.querySelector('.hero-img img'),word=document.getElementById('bigword'),prog=word&&word.parentElement;
+  var mq=document.querySelector('.marquee-track'),anim=mq&&mq.getAnimations?mq.getAnimations()[0]:null,lastY=scrollY,boost=1,ticking=false;
+  function frame(){
+    ticking=false;var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.transform='scaleX('+(h>0?y/h:0)+')';
+    if(y<innerHeight*1.2&&img.getAnimations().every(function(a){return a.playState==='finished'})) img.style.transform='translateY('+y*0.25+'px) scale('+(1+y*0.0002)+')';
+    var r=prog?prog.getBoundingClientRect():null;if(r&&r.bottom>0&&r.top<innerHeight){word.style.transform='translate('+(-r.top*0.35-200)+'px,-50%)';}
+    if(anim){boost=Math.min(6,1+Math.abs(y-lastY)*0.15);anim.playbackRate=boost;}
+    lastY=y;
   }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      if (entries[0].isIntersecting) { loadTurnstile(); io.disconnect(); }
-    }, { rootMargin: '800px 0px' });
-    io.observe(form);
-    io.observe(document.getElementById('training-form'));
-  } else {
-    loadTurnstile();
-  }
-  form.addEventListener('focusin', loadTurnstile);
-  document.getElementById('training-form').addEventListener('focusin', loadTurnstile);
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+  // ease the marquee back to normal speed after scrolling stops
+  setInterval(function(){if(anim&&anim.playbackRate>1){anim.playbackRate=Math.max(1,anim.playbackRate*0.85)}},80);
+  frame();
 
-  function say(msg, kind) {
-    statusEl.textContent = msg;
-    statusEl.className = 'status' + (kind ? ' ' + kind : '');
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    say('', '');
-
-    var f = form.elements;
-    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim());
-    var phoneDigits = f.phone.value.replace(/\D/g, '');
-
-    if (!f.first_name.value.trim() || !f.last_name.value.trim()) return say('Please enter your first and last name.', 'err');
-    if (!emailOk) return say('Please enter a valid email address.', 'err');
-    if (phoneDigits.length < 7) return say('Please enter a valid phone number.', 'err');
-
-    btn.disabled = true;
-    btn.textContent = 'Sending...';
-
-    fetch(form.action, { method: 'POST', body: new FormData(form) })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
-      .then(function (res) {
-        if (res.ok) {
-          form.reset();
-          if (window.turnstile) window.turnstile.reset();
-          say("Thanks! We got your question and will get back to you soon.", 'ok');
-        } else {
-          say(res.d.error || 'Something went wrong. Please try again.', 'err');
-          if (window.turnstile) window.turnstile.reset();
-        }
-      })
-      .catch(function () { say('Could not send. Check your connection and try again.', 'err'); })
-      .then(function () { btn.disabled = false; btn.textContent = 'Send my question'; });
+  // glow follows the mouse, or your finger on a phone
+  var cards=[].slice.call(document.querySelectorAll('.glow'));
+  function aim(c,x,y){var b=c.getBoundingClientRect();c.style.setProperty('--mx',(x-b.left)+'px');c.style.setProperty('--my',(y-b.top)+'px');}
+  cards.forEach(function(c){
+    c.addEventListener('pointermove',function(e){aim(c,e.clientX,e.clientY)});
+    c.addEventListener('pointerdown',function(e){aim(c,e.clientX,e.clientY);if(e.pointerType!=='mouse'){c.classList.add('lit');c.dataset.touch=Date.now();}});
   });
 
-  // Training sign-up form (phone, email, message). Goes to the same /api/lead, marked as training.
-  var tForm = document.getElementById('training-form');
-  var tBtn = document.getElementById('t-submit-btn');
-  var tStatus = document.getElementById('t-status');
-  var tCaptcha = tForm.querySelector('.cf-turnstile');
-
-  function tSay(msg, kind) {
-    tStatus.textContent = msg;
-    tStatus.className = 'status' + (kind ? ' ' + kind : '');
+  if(!fine){
+    // phones: each card lights up as it passes the middle of the screen, and the glow
+    // sweeps across it as you scroll
+    var touchTick=false;
+    function sweep(){
+      touchTick=false;var mid=innerHeight/2;
+      cards.forEach(function(c){
+        var b=c.getBoundingClientRect(),p=(mid-b.top)/b.height; // 0 at top edge, 1 at bottom edge
+        var tapped=c.dataset.touch&&Date.now()-c.dataset.touch<1500;
+        if(tapped) return;
+        if(p>-.15&&p<1.15){c.classList.add('lit');c.style.setProperty('--mx',(15+Math.max(0,Math.min(1,p))*70)+'%');c.style.setProperty('--my',(Math.max(0,Math.min(1,p))*100)+'%');}
+        else c.classList.remove('lit');
+      });
+    }
+    addEventListener('scroll',function(){if(!touchTick){touchTick=true;requestAnimationFrame(sweep)}},{passive:true});
+    sweep();
+    return; // the tilt and magnetic buttons below need a mouse
   }
 
-  tForm.addEventListener('submit', function (e) {
-    e.preventDefault();
-    tSay('', '');
+  // 3D tilt on the five program cards
+  document.querySelectorAll('.q').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform='perspective(700px) rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateY(-6px)';});
+    c.addEventListener('pointerleave',function(){c.style.transform='';});
+  });
 
-    var f = tForm.elements;
-    if (!f.parent_name.value.trim()) return tSay('Please enter your name.', 'err');
-    if (!f.player_name.value.trim()) return tSay("Please enter the player's name.", 'err');
-    if (!f.player_age.value.trim()) return tSay("Please enter the player's age or grade.", 'err');
-    if (!f.level.value) return tSay('Please choose an experience level.', 'err');
-    if (f.phone.value.replace(/\D/g, '').length < 7) return tSay('Please enter a valid phone number.', 'err');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) return tSay('Please enter a valid email address.', 'err');
-
-    tBtn.disabled = true;
-    tBtn.textContent = 'Sending...';
-
-    fetch(tForm.action, { method: 'POST', body: new FormData(tForm) })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
-      .then(function (res) {
-        if (res.ok) {
-          tForm.reset();
-          tSay("Thanks! We got your message and will reach out about training soon.", 'ok');
-        } else {
-          tSay(res.d.error || 'Something went wrong. Please try again.', 'err');
-        }
-        if (window.turnstile) window.turnstile.reset(tCaptcha);
-      })
-      .catch(function () { tSay('Could not send. Check your connection and try again.', 'err'); })
-      .then(function () { tBtn.disabled = false; tBtn.textContent = 'Send it'; });
+  // buttons pull toward the cursor
+  document.querySelectorAll('.btn').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*0.18)+'px '+((e.clientY-r.top-r.height/2)*0.3)+'px';});
+    b.addEventListener('pointerleave',function(){b.style.translate='';});
   });
 })();
 
-// YouTube videos load only when tapped, so the page stays fast.
-document.querySelectorAll('.yt').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&playsinline=1&rel=0';
-    f.title = b.getAttribute('aria-label').replace('Play video: ', '');
-    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    var box = document.createElement('div');
-    box.className = 'yt';
-    box.appendChild(f);
-    b.replaceWith(box);
-  }, { once: true });
-});
+// Training request form: sends to /api/lead (same as the old site), with the Turnstile captcha.
+(function(){
+  var tForm=document.getElementById('training-form'),tBtn=document.getElementById('t-submit-btn'),tStatus=document.getElementById('t-status'),tCaptcha=tForm.querySelector('.cf-turnstile');
+  var loaded=false;
+  function loadTurnstile(){if(loaded)return;loaded=true;var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js';sc.async=true;document.head.appendChild(sc);}
+  if('IntersectionObserver' in window){var tio=new IntersectionObserver(function(en){if(en[0].isIntersecting){loadTurnstile();tio.disconnect();}},{rootMargin:'800px 0px'});tio.observe(tForm);}else loadTurnstile();
+  tForm.addEventListener('focusin',loadTurnstile);
+  function say(m,k){tStatus.textContent=m;tStatus.className='status'+(k?' '+k:'');}
+  var label=tBtn.innerHTML;
+  tForm.addEventListener('submit',function(e){
+    e.preventDefault();say('','');
+    var f=tForm.elements;
+    if(!f.parent_name.value.trim())return say('Please enter your name.','err');
+    if(!f.player_name.value.trim())return say("Please enter the player's name.",'err');
+    if(!f.player_age.value.trim())return say("Please enter the player's age or grade.",'err');
+    if(!f.level.value)return say('Please choose an experience level.','err');
+    if(f.phone.value.replace(/\D/g,'').length<7)return say('Please enter a valid phone number.','err');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim()))return say('Please enter a valid email address.','err');
+    tBtn.disabled=true;tBtn.textContent='Sending...';
+    fetch(tForm.action,{method:'POST',body:new FormData(tForm)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(d){return {ok:r.ok,d:d};});})
+      .then(function(res){
+        if(res.ok){tForm.reset();say("Thanks! We got your message and will reach out about training soon.",'ok');}
+        else say(res.d.error||'Something went wrong. Please try again.','err');
+        if(window.turnstile)window.turnstile.reset(tCaptcha);
+      })
+      .catch(function(){say('Could not send. Check your connection and try again.','err');})
+      .then(function(){tBtn.disabled=false;tBtn.innerHTML=label;});
+  });
+})();
 </script>
 </body>
 </html>

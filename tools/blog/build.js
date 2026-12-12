@@ -5,14 +5,15 @@ const site = path.resolve(__dirname, '..', '..'), S = path.join(__dirname, 'arti
 const home = fs.readFileSync(path.join(site, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
 const gtm = home.match(/<!-- Google Tag Manager \(delayed[\s\S]*?<!-- End Google Tag Manager -->/)[0];
 const gtmNoscript = home.match(/<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->/)[0];
-const footer = home.match(/<footer>[\s\S]*?<\/footer>/)[0]
+// The blog keeps its own logo and footer (saved in tools/blog/parts/), since the homepage has its own design.
+const footer = fs.readFileSync(path.join(__dirname, 'parts', 'footer.html'), 'utf8').replace(/\r\n/g, '\n').trim()
   .replace('<p style="margin-top:6px">Follow the journey</p>',
     '<p style="margin-top:6px">Follow the journey</p>\n    <p class="footlinks"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a></p>')
   .replace('<span id="yr">2026</span>', '2026');
 const icon = home.match(/<link rel="icon"[^>]*>/)[0];
 const BASE = 'https://bouncemethod.net';
-// BM logo mark: the same blue svg as the homepage header
-const logoSvg = home.match(/<a class="logo" href="#top">(<svg[\s\S]*?<\/svg>)/)[1];
+// BM logo mark: the blue svg the blog header uses
+const logoSvg = fs.readFileSync(path.join(__dirname, 'parts', 'logo.svg'), 'utf8').trim();
 
 const css = `
   @font-face{font-family:Anton;src:url(/fonts/anton.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
