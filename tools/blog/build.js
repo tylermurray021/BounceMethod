@@ -5,15 +5,22 @@ const site = path.resolve(__dirname, '..', '..'), S = path.join(__dirname, 'arti
 const home = fs.readFileSync(path.join(site, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
 const gtm = home.match(/<!-- Google Tag Manager \(delayed[\s\S]*?<!-- End Google Tag Manager -->/)[0];
 const gtmNoscript = home.match(/<!-- Google Tag Manager \(noscript\) -->[\s\S]*?<!-- End Google Tag Manager \(noscript\) -->/)[0];
-// The blog keeps its own logo and footer (saved in tools/blog/parts/), since the homepage has its own design.
-const footer = fs.readFileSync(path.join(__dirname, 'parts', 'footer.html'), 'utf8').replace(/\r\n/g, '\n').trim()
-  .replace('<p style="margin-top:6px">Follow the journey</p>',
-    '<p style="margin-top:6px">Follow the journey</p>\n    <p class="footlinks"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a></p>')
-  .replace('<span id="yr">2026</span>', '2026');
+// Footer in the same style as the homepage.
+const footer = `<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <a class="logo" href="/"><i>BM</i>Bounce Method</a>
+      <nav aria-label="Footer">
+        <a href="/#training">Training</a><a href="/#parents">For parents</a><a href="/blog/">Blog</a>
+        <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="fine">Training tips are general information. Stop any exercise that causes sharp or lasting pain and check with a qualified coach or healthcare professional. &copy; 2026 Bounce Method.</p>
+  </div>
+</footer>`;
 const icon = home.match(/<link rel="icon"[^>]*>/)[0];
 const BASE = 'https://bouncemethod.net';
-// BM logo mark: the blue svg the blog header uses
-const logoSvg = fs.readFileSync(path.join(__dirname, 'parts', 'logo.svg'), 'utf8').trim();
 
 const css = `
   @font-face{font-family:Anton;src:url(/fonts/anton.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -178,7 +185,50 @@ const css = `
   .calc-stat:nth-child(2) .calc-num{background:none;color:var(--text)}
   .callout{border-color:var(--line);background:rgba(37,99,235,.1)}
   .eyebrow,.toc-title,.author-label,.btn,.btn:hover,.trainbar,.day .d{background:var(--a1)}
-  .btn:hover{background:#1d4ed8;filter:none}`;
+  .btn:hover{background:#1d4ed8;filter:none}
+  /* ===== new look (matches the 2026 homepage) ===== */
+  :root{--bg:#09090b;--panel:rgba(255,255,255,.035);--panel-2:#141418;--line:rgba(255,255,255,.08);--text:#f5f5f7;--muted:#9a9aa3;--orange:#7cc4ff;--pink:#7cc4ff;--sky:#7cc4ff;--radius:22px;--ease:cubic-bezier(.2,.7,.2,1)}
+  body{background:var(--bg)}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:200;background:linear-gradient(90deg,#3b82f6,var(--sky));transform-origin:left;transform:scaleX(0)}
+  .nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 10px 0 20px;border-radius:999px;background:rgba(15,15,18,.6);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--line)}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Anton,"Anton Fallback",Impact,sans-serif;font-size:1.25rem;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;color:var(--text)}
+  .logo i{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--sky);display:grid;place-items:center;font-style:normal;font-size:.7rem;color:var(--sky);animation:drop 1.1s var(--ease) both .2s}
+  .logo:hover i{animation:hop .6s var(--ease)}
+  @keyframes drop{0%{transform:translateY(-60px);opacity:0}45%{transform:translateY(0);opacity:1}62%{transform:translateY(-14px)}78%{transform:translateY(0)}88%{transform:translateY(-4px)}100%{transform:none}}
+  @keyframes hop{30%{transform:translateY(-10px) rotate(-20deg)}60%{transform:translateY(0) rotate(0)}80%{transform:translateY(-3px)}}
+  .nav-links{display:flex;gap:30px;font-size:.9rem}
+  .nav-links a{color:var(--muted);text-decoration:none}.nav-links a:hover,.nav-links a[aria-current]{color:var(--text)}
+  @media(max-width:760px){.nav-links{display:none}}
+  .btn,.btn:hover{background:var(--text);color:#0a0a0a;border-radius:999px;box-shadow:none;filter:none;letter-spacing:.01em;text-transform:none;font-weight:700}
+  .btn{transition:transform .25s var(--ease),box-shadow .25s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -12px rgba(124,196,255,.6)}
+  .btn.small{min-height:42px;padding:0 20px;font-size:.85rem}
+  .eyebrow,.toc-title,.author-label{display:inline-flex;align-items:center;gap:10px;transform:none;background:none;padding:0;border-radius:0;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.22em}
+  .eyebrow::before,.toc-title::before,.author-label::before{content:"";width:22px;height:1px;background:var(--sky)}
+  .page-head{padding:130px 0 30px;background:radial-gradient(700px 380px at 85% 0%,rgba(124,196,255,.14),transparent 60%)}
+  .page-head h1{animation:rise 1s var(--ease) both .1s}
+  .page-head .eyebrow,.page-head .meta{animation:rise 1s var(--ease) both}
+  @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  article a,.crumbs a:hover{color:var(--sky)}
+  .card,.post,.toc,.author,.club,.callout,.cta,.calc,.quote,.table-wrap{border-radius:var(--radius)}
+  .post,.toc,.author,.club,.cta,.calc,.card{background:var(--panel);border-color:var(--line)}
+  .callout{background:rgba(124,196,255,.07);border-color:rgba(124,196,255,.2)}
+  .post{transition:border-color .3s,transform .4s var(--ease)}
+  .post:hover{border-color:var(--sky);transform:translateY(-4px)}
+  .club-badge{background:rgba(124,196,255,.1);border-color:var(--sky);color:var(--sky)}
+  .calc-num,td:first-child{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--sky)}
+  .calc-out{background:rgba(124,196,255,.07);border-color:rgba(124,196,255,.3)}
+  .quote{border-left-color:var(--sky)}
+  th{background:rgba(255,255,255,.04)}
+  .cta{background-image:radial-gradient(500px 240px at 50% 0%,rgba(124,196,255,.16),transparent 70%)}
+  footer.site{border-top:1px solid var(--line);padding:56px 0 60px;text-align:left}
+  .foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+  .foot nav{display:flex;gap:26px;flex-wrap:wrap;font-size:.92rem}
+  .foot nav a{color:var(--muted);text-decoration:none}.foot nav a:hover{color:var(--text)}
+  footer.site .fine{color:var(--muted);font-size:.78rem;margin:34px 0 0;max-width:80ch;opacity:.8}
+  @media(prefers-reduced-motion:reduce){.logo i,.page-head h1,.page-head .eyebrow,.page-head .meta{animation:none}}`;
 
 function page({ title, desc, url, ogType, jsonld, current, body, image }) {
   return `<!doctype html>
@@ -190,7 +240,7 @@ ${gtm}
 <title>${title}</title>
 <meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#09090b">
 <meta property="og:site_name" content="Bounce Method">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
@@ -211,13 +261,16 @@ ${icon}
 <body>
 ${gtmNoscript}
 
-<header class="bar">
+<div class="progress" id="progress"></div>
+<header class="nav">
   <div class="wrap">
-    <a class="logo" href="/">${logoSvg}Bounce <span>Method</span></a>
-    <nav aria-label="Main">
-      <a class="navlink" href="/blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a>
-      <a class="btn small" href="https://stan.store/bouncemethod" target="_blank" rel="noopener"><span class="long">Get the program</span><span class="short">Get it</span></a>
+    <a class="logo" href="/"><i>BM</i>Bounce Method</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#training">Training</a>
+      <a href="/#parents">For parents</a>
+      <a href="/blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a>
     </nav>
+    <a class="btn small" href="/#book">Book training</a>
   </div>
 </header>
 
@@ -226,6 +279,10 @@ ${body}
 </main>
 
 ${footer}
+<script>
+// Blue reading-progress line at the top
+(function(){var b=document.getElementById('progress');function u(){var h=document.documentElement.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?scrollY/h:0)+')';}addEventListener('scroll',u,{passive:true});u();})();
+</script>
 ${body.includes('class="yt"') ? "<script>\n// YouTube videos load only when tapped, so the page stays fast.\ndocument.querySelectorAll('.yt').forEach(function (b) {\n  b.addEventListener('click', function () {\n    var f = document.createElement('iframe');\n    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&playsinline=1&rel=0';\n    f.title = b.getAttribute('aria-label').replace('Play video: ', '');\n    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';\n    f.allowFullscreen = true;\n    var box = document.createElement('div');\n    box.className = 'yt';\n    box.appendChild(f);\n    b.replaceWith(box);\n  }, { once: true });\n});\n</script>\n" : ''}</body>
 </html>
 `;
@@ -233,15 +290,15 @@ ${body.includes('class="yt"') ? "<script>\n// YouTube videos load only when tapp
 
 const cta = `    <aside class="cta" aria-labelledby="cta-title">
       <p class="eyebrow">Bounce Method</p>
-      <h2 class="display" id="cta-title">Want the full plan?</h2>
-      <p>Bounce Method is a complete vertical jump program for athletes. Get instant access and start training this week.</p>
-      <a class="btn" href="https://stan.store/bouncemethod" target="_blank" rel="noopener">Get the program</a>
+      <h2 class="display" id="cta-title">Train with Tyler.</h2>
+      <p>One-on-one basketball skills training in FishHawk, Lithia and Tampa: finishing, footwork, ball handling, shooting and more. Request a spot and Tyler will reach out.</p>
+      <a class="btn" href="/#book">Book training <span aria-hidden="true">&rarr;</span></a>
     </aside>`;
 
 const author = `      <aside class="author" aria-label="About the author">
         <p class="author-label">About the author</p>
         <p class="author-name">Tyler Murray</p>
-        <p>Tyler Murray is the founder of Bounce Method. He wasn't always able to dunk. By combining strength, power and jump training, he now dunks consistently. He created Bounce Method to give athletes a clear, structured program built on established training principles.</p>
+        <p>Tyler Murray is the founder of Bounce Method. He wasn't always able to dunk. By combining strength, power and jump training, he now dunks consistently. He plays varsity at Newsome High School and started Bounce Method to coach younger players one-on-one in FishHawk, Lithia and Tampa.</p>
         <p>Follow his training on <a href="https://www.tiktok.com/@bounce.method" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/bounce.method/" target="_blank" rel="noopener">Instagram</a> @bounce.method.</p>
       </aside>`;
 
